@@ -1,67 +1,103 @@
-export type Relation = 'partner' | 'friend' | 'family' | 'colleague' | 'self'
-export type Archetype = 'explorer' | 'creator' | 'strategist' | 'caretaker' | 'dreamer'
-export type Season = 'spring' | 'summer' | 'autumn' | 'winter'
+export type RelationType = 'partner' | 'friend' | 'parent' | 'sibling' | 'colleague' | 'child' | 'other'
+export type ArchetypeType = 'explorer' | 'creator' | 'strategist' | 'caretaker' | 'dreamer'
+export type SeasonType = 'spring' | 'summer' | 'autumn' | 'winter'
 export type FeedbackSignal = 'liked' | 'disliked' | 'purchased'
-export type GiftCategory = 'experience' | 'product' | 'subscription' | 'wellness' | 'home' | 'food' | 'travel'
+export type GiftCategory = 'experience' | 'object' | 'digital' | 'consumable' | 'personalized'
 
-export type Gift = {
-  id: number
+export type ArchetypeScores = {
+  explorer: number
+  creator: number
+  strategist: number
+  caretaker: number
+  dreamer: number
+}
+
+export type Vector = number[]
+export type EmbeddingVector = Vector
+
+export type GiftRow = {
+  id: string
   name: string
   description: string
   category: GiftCategory
   subcategory: string | null
   price_min: number
   price_max: number
-  archetype_scores: Record<Archetype, number>
+  archetype_scores: ArchetypeScores
   risk_level: number
   avoid_tags: string[]
-  season_affinity: string[]
+  season_affinity: SeasonType[]
   affiliate_url: string | null
   image_url: string | null
   active: boolean
   created_at: string
 }
 
-export type SessionRecord = {
-  id: number
+export type GiftInsert = Omit<GiftRow, 'id' | 'created_at'> & {
+  embedding: Vector
+}
+
+export type SessionRow = {
+  id: string
+  session_token: string
   budget_min: number
   budget_max: number
-  relation: Relation
-  archetype: Archetype
-  season: Season
+  relation: RelationType
+  archetype: ArchetypeType
+  season: SeasonType
   avoid_tags: string[]
   risk_score: number
   free_text: string | null
   extracted_keywords: string[]
-  profile_embedding: number[] | null
+  profile_embedding: Vector | null
   results: unknown | null
   created_at: string
 }
 
-export type FeedbackRecord = {
-  id: number
-  session_id: number
-  gift_id: number
+export type SessionInsert = Omit<SessionRow, 'id' | 'created_at'>
+
+export type FeedbackRow = {
+  id: string
+  session_id: string
+  gift_id: string
   signal: FeedbackSignal
   created_at: string
 }
 
+export type FeedbackInsert = Omit<FeedbackRow, 'id' | 'created_at'>
+
 export type QuestionnaireAnswers = {
   budget_min: number
   budget_max: number
-  relation: Relation
-  archetype: Archetype
-  season: Season
+  relation: RelationType
+  archetype: ArchetypeType
+  season: SeasonType
   avoid_tags: string[]
   risk_score: number
   free_text?: string
 }
 
-export type MatchGiftResult = Gift & {
-  similarity: number
+export type SessionProfile = {
+  relation: RelationType
+  archetype: ArchetypeType
+  season: SeasonType
+  risk_score: number
+  avoid_tags: string[]
+  free_text?: string
+  profile_text: string
+  profile_embedding?: Vector
 }
 
-export type Pitch = {
-  gift_id: number
+export type Gift = Omit<GiftRow, 'active' | 'created_at'> & {
+  active: boolean
+}
+
+export type GiftPitch = {
+  gift_id: string
+  pitch: string
+}
+
+export type MatchResult = Gift & {
+  similarity: number
   pitch: string
 }

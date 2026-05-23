@@ -1,33 +1,34 @@
 import type { QuestionnaireAnswers } from '@/types'
 
-export type UserProfile = {
-  relation: string
-  archetype: string
-  season: string
-  avoid_tags: string[]
-  risk_score: number
-  free_text?: string
-  semanticProfile: string
+function describeRisk(risk_score: number): string {
+  if (risk_score <= 3) {
+    return 'bassa tolleranza al rischio'
+  }
+  if (risk_score <= 7) {
+    return 'moderata tolleranza al rischio'
+  }
+  return 'alta tolleranza al rischio'
 }
 
-export function buildProfile(answers: QuestionnaireAnswers): UserProfile {
-  const semanticProfile = [
-    answers.relation,
-    answers.archetype,
-    answers.season,
-    answers.free_text ?? '',
-    answers.avoid_tags.join(' '),
+export function buildProfileText(answers: QuestionnaireAnswers): string {
+  const avoidances = answers.avoid_tags.length > 0
+    ? `Non interessato a: ${answers.avoid_tags.join(', ')}.`
+    : ''
+
+  const freeText = answers.free_text?.trim() ? `Informazioni personali: ${answers.free_text.trim()}.` : ''
+
+  return [
+    `Regalo per una persona ${answers.relation}.`,
+    `Archetipo principale: ${answers.archetype}.`,
+    `Stagione prevista: ${answers.season}.`,
+    `Livello di rischio: ${describeRisk(answers.risk_score)} (${answers.risk_score}/10).`,
+    avoidances,
+    freeText,
   ]
     .filter(Boolean)
     .join(' ')
+}
 
-  return {
-    relation: answers.relation,
-    archetype: answers.archetype,
-    season: answers.season,
-    avoid_tags: answers.avoid_tags,
-    risk_score: answers.risk_score,
-    free_text: answers.free_text,
-    semanticProfile,
-  }
+export function buildEmbeddingSource(answers: QuestionnaireAnswers): string {
+  return buildProfileText(answers)
 }

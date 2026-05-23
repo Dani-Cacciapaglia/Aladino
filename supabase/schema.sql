@@ -1,152 +1,134 @@
 -- supabase/schema.sql
 
--- Enable pgvector extension for embeddings.
-create extension if not exists vector;
+-- Enable required extensions for vector search and UUID generation.
+CREATE EXTENSION IF NOT EXISTS vector;
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
--- Enums used by the gift and questionnaire tables.
-create type relation_enum as enum (
+-- Enum definitions.
+CREATE TYPE gift_category AS ENUM (
+  'experience',
+  'object',
+  'digital',
+  'consumable',
+  'personalized'
+);
+
+CREATE TYPE relation_type AS ENUM (
   'partner',
   'friend',
-  'family',
+  'parent',
+  'sibling',
   'colleague',
-  'self'
+  'child',
+  'other'
 );
 
-create type archetype_enum as enum (
-  'explorer',
-  'creator',
-  'strategist',
-  'caretaker',
-  'dreamer'
-);
+CREATE TYPE feedback_signal AS ENUM ('liked', 'disliked', 'purchased');
 
-create type season_enum as enum (
-  'spring',
-  'summer',
-  'autumn',
-  'winter'
-);
+CREATE TYPE season_type AS ENUM ('spring', 'summer', 'autumn', 'winter');
 
-create type feedback_signal_enum as enum (
-  'liked',
-  'disliked',
-  'purchased'
-);
-
-create type gift_category_enum as enum (
-  'experience',
-  'product',
-  'subscription',
-  'wellness',
-  'home',
-  'food',
-  'travel'
-);
-
--- Product catalog table.
-create table if not exists gifts (
-  id bigserial primary key,
-  name text not null,
-  description text not null,
-  category gift_category_enum not null,
+-- Gifts catalog.
+CREATE TABLE IF NOT EXISTS gifts (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  name text NOT NULL,
+  description text NOT NULL,
+  category gift_category NOT NULL,
   subcategory text,
-  price_min integer not null,
-  price_max integer not null,
-  archetype_scores jsonb not null,
-  risk_level integer not null check (risk_level between 1 and 5),
-  avoid_tags text[] not null default '{}',
-  season_affinity text[] not null default '{}',
-  embedding vector(1536) not null,
+  price_min numeric NOT NULL,
+  price_max numeric NOT NULL,
+  archetype_scores jsonb NOT NULL,
+  risk_level integer NOT NULL CHECK (risk_level BETWEEN 1 AND 5),
+  avoid_tags text[] NOT NULL DEFAULT '{}',
+  season_affinity season_type[] NOT NULL DEFAULT '{}',
+  embedding vector(1536) NOT NULL,
   affiliate_url text,
   image_url text,
-  active boolean not null default true,
-  created_at timestamptz not null default now()
+  active boolean NOT NULL DEFAULT true,
+  created_at timestamptz NOT NULL DEFAULT now()
 );
 
-create index if not exists gifts_category_idx on gifts (category);
-create index if not exists gifts_price_min_idx on gifts (price_min);
-create index if not exists gifts_price_max_idx on gifts (price_max);
-create index if not exists gifts_active_idx on gifts (active);
-create index if not exists gifts_avoid_tags_idx on gifts using gin (avoid_tags);
-create index if not exists gifts_season_affinity_idx on gifts using gin (season_affinity);
-create index if not exists gifts_archetype_scores_idx on gifts using gin (archetype_scores jsonb_path_ops);
-create index if not exists gifts_embedding_ivfflat_idx on gifts using ivfflat (embedding vector_cosine_ops) with (lists = 100);
+CREATE INDEX IF NOT EXISTS gifts_category_idx ON gifts (category);
+CREATE INDEX IF NOT EXISTS gifts_price_min_idx ON gifts (price_min);
+CREATE INDEX IF NOT EXISTS gifts_price_max_idx ON gifts (price_max);
+CREATE INDEX IF NOT EXISTS gifts_active_idx ON gifts (active);
+CREATE INDEX IF NOT EXISTS gifts_avoid_tags_idx ON gifts USING gin (avoid_tags);
+CREATE INDEX IF NOT EXISTS gifts_season_affinity_idx ON gifts USING gin (season_affinity);
+CREATE INDEX IF NOT EXISTS gifts_archetype_scores_idx ON gifts USING gin (archetype_scores jsonb_path_ops);
+CREATE INDEX IF NOT EXISTS gifts_embedding_ivfflat_idx ON gifts USING ivfflat (embedding vector_cosine_ops) WITH (lists = 100);
 
-alter table gifts enable row level security;
-create policy gifts_active_select on gifts for select using (active = true);
-create policy gifts_public_insert on gifts for insert with check (auth.role() = 'service_role');
+ALTER TABLE gifts ENABLE ROW LEVEL SECURITY;
+CREATE POLICY gifts_public_select ON gifts FOR SELECT USING (active = true);
 
--- Questionnaire sessions table.
-create table if not exists sessions (
-  id bigserial primary key,
-  budget_min integer not null,
-  budget_max integer not null,
-  relation relation_enum not null,
-  archetype archetype_enum not null,
-  season season_enum not null,
-  avoid_tags text[] not null default '{}',
-  risk_score integer not null check (risk_score between 1 and 10),
+-- Sessions table.
+CREATE TABLE IF NOT EXISTS sessions (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  session_token uuid NOT NULL DEFAULT gen_random_uuid(),
+  budget_min numeric NOT NULL,
+  budget_max numeric NOT NULL,
+  relation relation_type NOT NULL,
+  archetype archetype_type NOT NULL,
+  season season_type NOT NULL,
+  avoid_tags text[] NOT NULL DEFAULT '{}',
+  risk_score integer NOT NULL CHECK (risk_score BETWEEN 1 AND 10),
   free_text text,
-  extracted_keywords text[] not null default '{}',
+  extracted_keywords text[] NOT NULL DEFAULT '{}',
   profile_embedding vector(1536),
   results jsonb,
-  created_at timestamptz not null default now()
+  created_at timestamptz NOT NULL DEFAULT now()
 );
 
-create index if not exists sessions_relation_idx on sessions (relation);
-create index if not exists sessions_archetype_idx on sessions (archetype);
-create index if not exists sessions_season_idx on sessions (season);
-create index if not exists sessions_avoid_tags_idx on sessions using gin (avoid_tags);
-create index if not exists sessions_profile_embedding_ivfflat_idx on sessions using ivfflat (profile_embedding vector_cosine_ops) with (lists = 50);
+CREATE INDEX IF NOT EXISTS sessions_relation_idx ON sessions (relation);
+CREATE INDEX IF NOT EXISTS sessions_archetype_idx ON sessions (archetype);
+CREATE INDEX IF NOT EXISTS sessions_season_idx ON sessions (season);
+CREATE INDEX IF NOT EXISTS sessions_avoid_tags_idx ON sessions USING gin (avoid_tags);
+CREATE INDEX IF NOT EXISTS sessions_profile_embedding_ivfflat_idx ON sessions USING ivfflat (profile_embedding vector_cosine_ops) WITH (lists = 100);
 
-alter table sessions enable row level security;
-create policy sessions_public_insert on sessions for insert with check (auth.role() = 'anon');
-create policy sessions_public_select on sessions for select using (auth.role() = 'anon');
+ALTER TABLE sessions ENABLE ROW LEVEL SECURITY;
+CREATE POLICY sessions_anon_insert ON sessions FOR INSERT WITH CHECK (auth.role() = 'anon');
 
 -- Feedback table.
-create table if not exists feedback (
-  id bigserial primary key,
-  session_id bigint not null references sessions(id) on delete cascade,
-  gift_id bigint not null references gifts(id) on delete cascade,
-  signal feedback_signal_enum not null,
-  created_at timestamptz not null default now()
+CREATE TABLE IF NOT EXISTS feedback (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  session_id uuid NOT NULL REFERENCES sessions(id) ON DELETE CASCADE,
+  gift_id uuid NOT NULL REFERENCES gifts(id) ON DELETE CASCADE,
+  signal feedback_signal NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now()
 );
 
-create index if not exists feedback_session_idx on feedback (session_id);
-create index if not exists feedback_gift_idx on feedback (gift_id);
-create index if not exists feedback_signal_idx on feedback (signal);
+CREATE INDEX IF NOT EXISTS feedback_session_idx ON feedback (session_id);
+CREATE INDEX IF NOT EXISTS feedback_gift_idx ON feedback (gift_id);
+CREATE INDEX IF NOT EXISTS feedback_signal_idx ON feedback (signal);
 
-alter table feedback enable row level security;
-create policy feedback_public_insert on feedback for insert with check (auth.role() = 'anon');
-create policy feedback_public_select on feedback for select using (auth.role() = 'anon');
+ALTER TABLE feedback ENABLE ROW LEVEL SECURITY;
+CREATE POLICY feedback_anon_insert ON feedback FOR INSERT WITH CHECK (auth.role() = 'anon');
 
--- Helper function for RAG-style retrieval.
-create or replace function match_gifts(
+-- RAG retrieval helper.
+CREATE OR REPLACE FUNCTION match_gifts(
   query_embedding vector(1536),
-  min_budget integer,
-  max_budget integer,
-  avoid_tags text[] default '{}',
-  limit_results integer default 30
+  match_count int DEFAULT 30,
+  similarity_threshold float DEFAULT 0.3,
+  budget_min numeric DEFAULT 0,
+  budget_max numeric DEFAULT 9999,
+  avoid_tags text[] DEFAULT '{}'
 )
-returns table (
-  id bigint,
+RETURNS TABLE(
+  id uuid,
   name text,
   description text,
-  category gift_category_enum,
+  category gift_category,
   subcategory text,
-  price_min integer,
-  price_max integer,
+  price_min numeric,
+  price_max numeric,
   archetype_scores jsonb,
-  risk_level integer,
+  risk_level int,
   avoid_tags text[],
-  season_affinity text[],
+  season_affinity season_type[],
   affiliate_url text,
   image_url text,
-  active boolean,
-  similarity double precision
+  similarity float
 )
-language sql stable as $$
-select
+LANGUAGE sql STABLE AS $$
+SELECT
   g.id,
   g.name,
   g.description,
@@ -160,13 +142,13 @@ select
   g.season_affinity,
   g.affiliate_url,
   g.image_url,
-  g.active,
-  1 - (g.embedding <#> query_embedding) as similarity
-from gifts g
-where g.active = true
-  and g.price_min >= min_budget
-  and g.price_max <= max_budget
-  and not (g.avoid_tags && avoid_tags)
-order by similarity desc
-limit limit_results;
+  1 - (g.embedding <=> query_embedding) AS similarity
+FROM gifts g
+WHERE g.active = true
+  AND g.price_min >= budget_min
+  AND g.price_max <= budget_max
+  AND NOT (g.avoid_tags && avoid_tags)
+  AND 1 - (g.embedding <=> query_embedding) >= similarity_threshold
+ORDER BY similarity DESC
+LIMIT match_count;
 $$;
