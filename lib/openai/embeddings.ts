@@ -1,6 +1,7 @@
 import { env } from '@/lib/env'
 import { VECTOR_DIM, OPENAI_EMBEDDING_MODEL, OLLAMA_EMBEDDING_MODEL } from '@/lib/constants'
 import type { EmbeddingVector } from '@/types'
+import { mockEmbed } from './mock'
 
 const OPENAI_EMBEDDING_URL = 'https://api.openai.com/v1/embeddings'
 
@@ -29,7 +30,22 @@ export async function embedBatch(texts: string[]): Promise<EmbeddingVector[]> {
   const embeddings: EmbeddingVector[] = []
 
   for (const chunk of chunks) {
-    const response = await (env.EMBEDDING_PROVIDER === 'ollama' ? embedWithOllama(chunk) : embedWithOpenAI(chunk))
+    // if credentials are missing, return a deterministic mock embedding for local prototype
+    const useOllama = env.EMBEDDING_PROVIDER === 'ollama'
+    const missingOpenAI = !env.OPENAI_API_KEY && !useOllama
+    const missingOllama = useOllama && !env.OLLAMA_BASE_URL
+    if (missingOpenAI || missingOllama) {
+      const response = mockEmbed(chunk)
+      response.forEach((embedding, index) => {
+        if (!validateEmbeddingDimension(embedding)) {
+          throw new Error(`Embedding dimension mismatch for item ${index}; expected ${VECTOR_DIM}`)
+        }
+        embeddings.push(embedding)
+      })
+      continue
+    }
+
+    const response = await (useOllama ? embedWithOllama(chunk) : embedWithOpenAI(chunk))
     response.forEach((embedding, index) => {
       if (!validateEmbeddingDimension(embedding)) {
         throw new Error(`Embedding dimension mismatch for item ${index}; expected ${VECTOR_DIM}`)

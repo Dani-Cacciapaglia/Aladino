@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "seed": "tsx scripts/seed-catalog.ts"
+    "seed": "tsx scripts/seed-catalog.ts",
+    "mock-api": "node scripts/mock-api.js"
   },
   "dependencies": {
     "ai": "^1.0.0",

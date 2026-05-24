@@ -1,6 +1,7 @@
 import { env } from '@/lib/env'
 import type { GiftPitch, GiftRow, SessionProfile } from '@/types'
 import { OPENAI_PITCH_MODEL, GROQ_PITCH_MODEL } from '@/lib/constants'
+import { mockGeneratePitches } from './mock'
 
 interface OpenAIChatMessage {
   role: 'system' | 'user' | 'assistant'
@@ -30,10 +31,15 @@ export async function generatePitches(gifts: GiftRow[], profile: SessionProfile)
     return []
   }
 
-  if (env.AI_PROVIDER === 'groq') {
-    return generateGroqPitches(gifts, profile)
+  // If credentials are missing, return deterministic mock pitches for the prototype
+  const wantsGroq = env.AI_PROVIDER === 'groq'
+  const missingGroq = wantsGroq && !env.GROQ_API_KEY
+  const missingOpenAI = !wantsGroq && !env.OPENAI_API_KEY
+  if (missingGroq || missingOpenAI) {
+    return mockGeneratePitches(gifts, profile)
   }
 
+  if (wantsGroq) return generateGroqPitches(gifts, profile)
   return generateOpenAIPitches(gifts, profile)
 }
 

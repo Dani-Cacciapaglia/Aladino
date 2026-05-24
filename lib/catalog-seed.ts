@@ -103,7 +103,7 @@ async function fetchExistingGiftNames(names: string[]): Promise<Set<string>> {
   }
 
   const existing = new Set<string>()
-  data?.forEach((row) => {
+  data?.forEach((row: any) => {
     if (typeof row.name === 'string') {
       existing.add(row.name.trim().toLowerCase())
     }
