@@ -5,8 +5,8 @@ type StepAvoidProps = {
 
 export function StepAvoid({ value, onSelect }: StepAvoidProps) {
   return (
-    <section>
-      <h2 className="text-2xl font-semibold mb-3">Cosa evitare</h2>
+    <section aria-labelledby="avoid-label">
+      <h2 id="avoid-label" className="text-2xl font-semibold mb-3 text-center">Cosa evitare</h2>
       <div className="grid gap-3 sm:grid-cols-2">
         {['alcohol', 'tech', 'clothing', 'food', 'travel'].map((tag) => (
           <button
@@ -18,9 +18,10 @@ export function StepAvoid({ value, onSelect }: StepAvoidProps) {
               onSelect(next)
             }}
             aria-pressed={(value ?? []).includes(tag)}
-            className={`rounded-full border border-slate-300 px-5 py-3 text-left hover:bg-slate-100 ${(value ?? []).includes(tag) ? 'bg-slate-100' : ''}`}
+            className={`rounded-full border-2 border-slate-300 px-5 py-3 text-center font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 hover:bg-emerald-50 transition ${(value ?? []).includes(tag) ? 'bg-emerald-100 border-emerald-400' : 'bg-white'}`}
+            tabIndex={0}
           >
-            {tag}
+            {tag.charAt(0).toUpperCase() + tag.slice(1)}
           </button>
         ))}
       </div>

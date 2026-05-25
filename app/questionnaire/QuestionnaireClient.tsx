@@ -10,9 +10,11 @@ import { StepFreeText } from '@/components/questionnaire/StepFreeText'
 import { StepRelation } from '@/components/questionnaire/StepRelation'
 import { StepRisk } from '@/components/questionnaire/StepRisk'
 import { StepSeason } from '@/components/questionnaire/StepSeason'
+import { Button } from '@/components/ui/button'
 
 export default function QuestionnaireClient() {
   const router = useRouter()
+  // If you want to add StepSeason, set total = 7 and adjust the order below
   const total = 6
   const [step, setStep] = useState(1)
 
@@ -50,41 +52,34 @@ export default function QuestionnaireClient() {
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-slate-50 p-6">
-      <div className="max-w-4xl w-full rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-        <h1 className="text-2xl font-semibold mb-4">Questionario rapido</h1>
-        <ProgressBar currentStep={step} totalSteps={total} />
-        <div className="mt-6">
-          {step === 1 && <StepRelation value={relation} onSelect={(v) => setRelation(v)} />}
-          {step === 2 && <StepArchetype value={archetype} onSelect={(v) => setArchetype(v)} />}
+    <main className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
+      <div className="max-w-2xl w-full rounded-3xl border border-slate-200 bg-white p-0 shadow-lg flex flex-col items-stretch">
+        <header className="px-8 pt-8 pb-2">
+          <h1 className="text-3xl font-bold mb-2 text-center">Questionario rapido</h1>
+          <ProgressBar currentStep={step} totalSteps={total} />
+        </header>
+        <section className="flex-1 px-8 py-6 flex flex-col justify-center">
+          {step === 1 && <StepRelation value={relation} onSelect={setRelation} />}
+          {step === 2 && <StepArchetype value={archetype} onSelect={setArchetype} />}
           {step === 3 && <StepBudget onSelect={(min, max) => setBudget({ min, max })} />}
-          {step === 4 && <StepAvoid value={avoid} onSelect={(arr) => setAvoid(arr)} />}
-          {step === 5 && <StepRisk value={risk} onSelect={(r) => setRisk(r)} />}
-          {step === 6 && <StepFreeText value={freeText} onChange={(t) => setFreeText(t)} />}
-        </div>
-
-        <div className="mt-8 flex items-center justify-between">
-          <button type="button" onClick={prev} className="rounded-2xl border px-4 py-2">
+          {step === 4 && <StepAvoid value={avoid} onSelect={setAvoid} />}
+          {step === 5 && <StepRisk value={risk} onSelect={setRisk} />}
+          {step === 6 && <StepFreeText value={freeText} onChange={setFreeText} />}
+        </section>
+        <nav className="px-8 pb-8 pt-2 flex items-center justify-between gap-4" aria-label="Navigazione questionario">
+          <Button type="button" onClick={prev} aria-label="Torna indietro" disabled={step === 1}>
             Indietro
-          </button>
+          </Button>
           {step < total ? (
-            <button
-              type="button"
-              onClick={next}
-              className="rounded-2xl bg-slate-900 text-white px-4 py-2 hover:bg-slate-700"
-            >
+            <Button type="button" onClick={next} aria-label="Passa alla domanda successiva" disabled={step === total}>
               Avanti
-            </button>
+            </Button>
           ) : (
-            <button
-              type="button"
-              onClick={submit}
-              className="rounded-2xl bg-emerald-600 text-white px-4 py-2 hover:bg-emerald-500"
-            >
+            <Button type="button" onClick={submit} aria-label="Invia risposte">
               Invia
-            </button>
+            </Button>
           )}
-        </div>
+        </nav>
       </div>
     </main>
   )

@@ -4,9 +4,9 @@ type StepBudgetProps = {
 
 export function StepBudget({ onSelect }: StepBudgetProps) {
   return (
-    <section>
-      <h2 className="text-2xl font-semibold mb-3">Budget</h2>
-      <p className="text-slate-600 mb-6">Seleziona la fascia di prezzo migliore per il regalo.</p>
+    <section aria-labelledby="budget-label">
+      <h2 id="budget-label" className="text-2xl font-semibold mb-3 text-center">Budget</h2>
+      <p className="text-slate-600 mb-6 text-center">Seleziona la fascia di prezzo migliore per il regalo.</p>
       <div className="grid gap-3 sm:grid-cols-2">
         {[
           { label: '€0-20', min: 0, max: 20 },
@@ -19,7 +19,8 @@ export function StepBudget({ onSelect }: StepBudgetProps) {
             key={opt.label}
             type="button"
             onClick={() => onSelect(opt.min, opt.max)}
-            className="rounded-2xl border border-slate-300 p-4 text-left hover:bg-slate-100"
+            className="rounded-2xl border-2 border-slate-300 p-4 text-center font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 hover:bg-emerald-50 transition bg-white"
+            tabIndex={0}
           >
             {opt.label}
           </button>
