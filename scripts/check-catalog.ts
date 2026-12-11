@@ -4,6 +4,7 @@
  * Esce con codice 1 se il catalogo non è valido.
  */
 import { CatalogSchema } from '@/lib/catalog/load'
+import { coverage, describeCell, poorestCells, stalePrices, PRICE_MAX_AGE_DAYS, TARGET_PER_CELL } from '@/lib/catalog/coverage'
 import catalogJson from '@/data/catalog.json'
 import { AnswersSchema } from '@/lib/domain/schemas'
 import { ARCHETYPE_IDS, BUDGET_BANDS, CATEGORIES, CATEGORY_IDS, DEADLINE_IDS, RELATION_IDS } from '@/lib/domain/vocabulary'
@@ -17,15 +18,25 @@ if (!parsed.success) {
 const gifts = parsed.data
 console.log(`Catalogo valido: ${gifts.length} prodotti, ${gifts.filter((g) => g.affiliate_url).length} con link affiliato.\n`)
 
-console.log('Prodotti per fascia di budget × categoria (obiettivo: almeno 8 per cella entro il lancio):')
+console.log(`Prodotti attivi per fascia di budget × categoria (obiettivo: almeno ${TARGET_PER_CELL} per cella entro il lancio):`)
 console.log(['fascia'.padEnd(12), ...CATEGORY_IDS.map((c) => CATEGORIES[c].slice(0, 10).padEnd(11))].join(''))
+const cells = coverage(gifts)
 for (const band of BUDGET_BANDS) {
-  const row = CATEGORY_IDS.map((c) => {
-    const n = gifts.filter((g) => g.category === c && g.price_min <= band.max * 1.1 && g.price_max >= band.min * 0.8).length
-    return String(n).padEnd(11)
-  })
+  const row = cells.filter((c) => c.band.id === band.id).map((c) => String(c.count).padEnd(11))
   console.log([band.label.padEnd(12), ...row].join(''))
 }
+
+const poorest = poorestCells(gifts)
+if (poorest.length > 0) {
+  console.log('\nDa cercare per prime (le 10 celle più povere):')
+  for (const c of poorest) console.log(`- ${describeCell(c)}`)
+}
+
+const { never, old } = stalePrices(gifts)
+console.log(`\nPrezzi: ${never.length} mai verificati, ${old.length} verificati da più di ${PRICE_MAX_AGE_DAYS} giorni.`)
+for (const { gift, days } of old.slice(0, 15)) console.log(`- ${gift.id}: ${days} giorni fa`)
+const linkedUnchecked = never.filter((g) => g.affiliate_url)
+if (linkedUnchecked.length > 0) console.log(`Attenzione: ${linkedUnchecked.length} prodotti hanno un link ma nessuna data di verifica (price_checked_at).`)
 
 let thin = 0
 let total = 0

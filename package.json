@@ -15,6 +15,8 @@
     "test:watch": "vitest",
     "eval": "tsx scripts/eval.ts",
     "catalog:check": "tsx scripts/check-catalog.ts",
+    "catalog:import": "tsx scripts/import-catalog.ts",
+    "catalog:export": "tsx scripts/export-catalog.ts",
     "seed": "tsx scripts/seed.ts",
     "check": "npm run typecheck && npm run test && npm run catalog:check"
   },

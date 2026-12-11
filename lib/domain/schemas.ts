@@ -79,6 +79,8 @@ export const GiftSchema = z
     affiliate_url: z.url().nullable().default(null),
     merchant: z.string().nullable().default(null),
     image_url: z.url().nullable().default(null),
+    /** Ultimo controllo a mano di prezzo e link (AAAA-MM-GG). Oltre 60 giorni va ricontrollato. */
+    price_checked_at: z.iso.date().nullable().default(null),
     active: z.boolean().default(true),
   })
   .refine((g) => g.price_max >= g.price_min, { message: 'price_max < price_min', path: ['price_max'] })
