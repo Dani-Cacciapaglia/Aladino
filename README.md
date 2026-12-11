@@ -1,6 +1,6 @@
 # Il Re dei Regali
 
-Sei domande, circa 90 secondi: cinque idee regalo scelte da un catalogo reale per **quella** persona, ognuna con il motivo per cui le piacerà.
+Sette domande, circa 90 secondi: cinque idee regalo scelte da un catalogo reale per **quella** persona, ognuna con il motivo per cui le piacerà.
 
 Funziona subito anche **senza nessuna chiave** (modalità demo): catalogo da `data/catalog.json`, estrazione degli interessi a regole, spiegazioni scritte a mano. Con una chiave Groq le spiegazioni diventano personalizzate; con Supabase si salvano sessioni e segnali.
 
@@ -11,6 +11,8 @@ npm install
 npm run dev          # http://localhost:3000
 npm run check        # typecheck + test + controllo catalogo
 npm run eval -- --full   # 12 persone di prova, risultati e spiegazioni
+npm run catalog:export -- catalogo.csv   # catalogo → CSV da aprire in Google Sheets
+npm run catalog:import -- catalogo.csv   # CSV → data/catalog.json (errori riga per riga, --prova, --sostituisci)
 ```
 
 Per i servizi veri copia `.env.example` in `.env.local` e compila (tutto facoltativo).
@@ -38,7 +40,8 @@ risposte (zod) ─┬─> estrazione profilo ── Groq gpt-oss-20b (JSON stric
 | `lib/matching` | Filtri, punteggio, diversificazione, pipeline: puro TypeScript, deterministico, testato |
 | `lib/llm` | Client Groq senza SDK, estrazione profilo, spiegazioni con regola del perché |
 | `lib/server` | Env (lette quando servono), Supabase, rate limit, log, servizio di matching |
-| `app` | Landing, gioco (`/gioco`), risultati (`/risultati`), API (`/api/match`, `/api/feedback`, `/api/health`) |
+| `app` | Landing, gioco (`/gioco`), risultati (`/risultati`), biglietto (`/biglietto`), idee pronte (`/idee`, `/idee/[slug]`), sitemap e robots, API (`/api/match`, `/api/feedback`, `/api/health`, `/api/condividi`) |
+| `data` | `catalog.json` (catalogo), `catalog-template.csv` (modello per il foglio), `pagine.json` (pagine per occasione, testi scritti a mano) |
 | `supabase/migrations` | Schema SQL, testato su Postgres in memoria (PGlite + pgvector) |
 | `scripts` | `eval` (persone di prova), `check-catalog` (copertura), `seed` (catalogo → Supabase) |
 
@@ -49,8 +52,15 @@ risposte (zod) ─┬─> estrazione profilo ── Groq gpt-oss-20b (JSON stric
 - **Esclusioni**: sul prodotto il campo è `contains` (cosa il regalo è o contiene). Lo schema precedente usava `avoid_tags` con il significato opposto e scartava proprio i regali giusti.
 - **Budget**: conta il prezzo d'ingresso del prodotto, con il 10% di tolleranza sul massimo. Il vecchio filtro (`price_max <= budget_max`) scartava prodotti validi.
 - **Privacy**: il testo libero non viene mai salvato né scritto nei log; le sessioni si cancellano dopo 180 giorni (`purge_old_sessions`).
+- **Archetipi in forma neutra** ("Mani creative", "Cuore di casa"…) e domande col nome, senza indovinare il genere di chi riceve il regalo.
+- **"Perché no?"**: dopo ↻ si può dire perché (ce l'ha già, banale, non è il suo stile, costa troppo). Un solo evento `scartato` per regalo, con il motivo se c'è.
+- **Condivisione senza dati personali**: l'immagine 1080×1350 (`/api/condividi`) contiene solo nomi e prezzi del catalogo; il biglietto resta nel browser.
+- **Gioco precompilato dall'URL** (`/gioco?relazione=…&budget=…`, vedi `lib/domain/prefill.ts`): nome e testo libero non passano mai dall'URL.
+- **Font self-hosted** con `next/font/local` (pacchetti @fontsource-variable): nessuna richiesta a Google, nessuna rete in build.
 - **Hosting**: il piano Hobby di Vercel vieta l'uso commerciale, link affiliati compresi. Per lo sviluppo va bene; prima di attivare i link affiliati serve Vercel Pro oppure Cloudflare Workers (OpenNext).
 
 ## Catalogo
 
-`data/catalog.json` contiene 54 prodotti **di esempio**: descrizioni e fasce di prezzo plausibili, ma nessun link e nessun prezzo verificato. Prima del lancio ogni prodotto va collegato a un negozio vero (`affiliate_url`, `merchant`, `price_checked_at`). `npm run catalog:check` mostra dove il catalogo è troppo sottile.
+`data/catalog.json` contiene 103 prodotti **di esempio**: descrizioni e fasce di prezzo plausibili, ma nessun link e nessun prezzo verificato. Prima del lancio ogni prodotto va collegato a un negozio vero (`affiliate_url`, `merchant`, `price_checked_at`). `npm run catalog:check` mostra dove il catalogo è troppo sottile (le 10 celle fascia × categoria più povere) e i prezzi verificati da più di 60 giorni.
+
+Flusso consigliato: `npm run catalog:export -- catalogo.csv` → importa in Google Sheets → aggiungi o correggi prodotti (liste separate da `|`) → scarica come CSV → `npm run catalog:import -- catalogo.csv` → `npm run catalog:check`.

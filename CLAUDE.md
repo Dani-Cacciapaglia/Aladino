@@ -10,12 +10,10 @@ Vincolo forte: **solo servizi gratuiti** finché possibile. Lancio proposto: bet
 Proprietario: Dani-Cacciapaglia. Le PR le approva lui: **mai merge su `main`**.
 
 ## 2. Stato attuale (leggi!)
-- `main` = vecchio scaffolding Copilot, **rotto** (install, build, avvio, SQL). Non ripararlo: è superato.
-- Branch **`feat/fondamenta-mvp`** = MVP funzionante. Commit `c4d00ca` + questo file. **Non ancora su GitHub**:
-  - se non lo trovi in remoto, chiedi all'utente il file `Aladino-fondamenta-mvp.bundle` e importalo:
-    `git fetch ./Aladino-fondamenta-mvp.bundle feat/fondamenta-mvp:feat/fondamenta-mvp && git push -u origin feat/fondamenta-mvp`
-  - poi apri la PR verso `main` (vedi §9, blocco A).
-- Verificato da clone pulito: `npm ci` ok, 38 test verdi, `next build` ok, flusso completo provato in browser headless.
+- `main` = vecchio scaffolding Copilot, **rotto**. Non ripararlo: è superato.
+- Fondamenta MVP (`c4d00ca` + CLAUDE.md) su GitHub nel branch `claude/project-thread-0vgcb1`, PR #1 verso `main`.
+- Sessione 2 (11/12/2026) sul branch `claude/project-thread-5tmo2h`, PR impilata sopra la #1 (blocchi B, C, D del Piano v4 + catalogo 103 prodotti). Un branch solo invece di tre: la sessione poteva pushare su un branch solo; i commit sono separati per blocco.
+- `npm run check`: 68 test verdi; `next build` ok; flusso completo provato in browser headless a 390 e 1280 px.
 - Senza chiavi gira in **modalità demo** (catalogo da file, estrazione a regole, spiegazioni scritte a mano).
 
 ## 3. Comandi
@@ -25,7 +23,9 @@ npm run dev              # localhost:3000
 npm run check            # typecheck + test (vitest) + controllo catalogo — DEVE passare prima di ogni PR
 npm run build
 npm run eval -- --full   # 12 persone di prova: risultati + spiegazioni
-npm run catalog:check    # copertura fascia × categoria, combinazioni povere
+npm run catalog:check    # copertura fascia × categoria, 10 celle più povere, prezzi scaduti
+npm run catalog:export -- f.csv   # catalogo → CSV (Google Sheets)
+npm run catalog:import -- f.csv   # CSV → data/catalog.json (--prova, --sostituisci)
 npm run seed             # data/catalog.json → Supabase (serve SUPABASE_URL + SERVICE_ROLE_KEY)
 ```
 
@@ -51,9 +51,12 @@ sessione salvata SENZA testo libero · cache 24 h per profilo · rate limit 12 r
 | `lib/matching/` | `text` (normalizza, radici), `filter`, `score`, `diversify` (MMR), `pipeline` (`recommend()`) — puro, deterministico |
 | `lib/llm/` | `groq.ts` (client fetch, timeout, `LlmError.kind`), `extract.ts`, `pitch.ts` (regola del perché, fallback) |
 | `lib/server/` | `env.ts` (lette quando servono, tutte facoltative), `db.ts`, `match-service.ts`, `rate-limit.ts`, `log.ts` |
-| `lib/catalog/load.ts` | Validazione catalogo, cache, ripiego su file |
-| `app/` | `/` landing, `/gioco` quiz, `/risultati`, API `/api/match`, `/api/feedback`, `/api/health` |
-| `components/` | `quiz/Quiz.tsx`, `quiz/Choice.tsx`, `results/Results.tsx`, `brand/Crown.tsx` |
+| `lib/catalog/` | `load` (validazione, cache, ripiego su file), `csv` (import/export), `coverage` (celle povere, prezzi scaduti) |
+| `lib/domain/prefill.ts` | Gioco precompilato dall'URL (`relazione`, `occasione`, `entro`, `budget`, `tipo`, `evita`, `rischio`) |
+| `lib/pages/ideas.ts` + `data/pagine.json` | Pagine `/idee/[slug]`: motore senza LLM, frasi scritte a mano |
+| `lib/share/` | id per l'immagine di condivisione, testo del biglietto |
+| `app/` | `/` landing, `/gioco`, `/risultati`, `/biglietto`, `/idee`, `/idee/[slug]`, `sitemap.ts`, `robots.ts`, API `/api/match`, `/api/feedback`, `/api/health`, `/api/condividi` (PNG 1080×1350) |
+| `components/` | `quiz/`, `results/` (Results, ShareList, tags), `card/Card.tsx` (biglietto), `brand/Crown.tsx` |
 | `supabase/migrations/0001_init.sql` | Schema idempotente, RLS, vista `gift_stats`, `purge_old_sessions()`, `ping()` |
 | `tests/` | `matching` (griglia 2.400 combinazioni), `llm` (fetch finto), `sql` (migrazione su PGlite) |
 | `scripts/` | `eval.ts`, `check-catalog.ts`, `seed.ts` |
@@ -87,17 +90,18 @@ sessione salvata SENZA testo libero · cache 24 h per profilo · rate limit 12 r
 - AGCOM (FAQ 16/03/2026): contenuti social con affiliazioni vanno segnalati come pubblicità (#adv / "link affiliato").
 - Mercato: Natale 2026 ~9,2 mld € in regali (216 €/persona); ~30 milioni di regali indesiderati a Natale in Italia.
 
-## 9. Backlog in ordine (ogni blocco = una PR)
-**A — Pubblicare le fondamenta**: push di `feat/fondamenta-mvp`, PR verso `main`, CI verde; aggiorna Next se uscita la patch del 15/12.
-**B — UI v2** (`feat/ui-v2`): nome al passo 1 (facoltativo) e usato nelle domande; pill "Perché no?" dopo ↻ (`reason` già accettato da `/api/feedback`); immagini prodotto con `next/image` quando c'è `image_url`; pagina `/biglietto` stampabile + Web Share; immagine condivisione 1080×1350 con `next/og` (senza nome né testo libero); font con `next/font`; screenshot 390/1280 px nella PR. Valutare archetipi in forma neutra.
-**C — Strumenti catalogo** (`feat/catalogo`): `scripts/import-catalog.ts` da CSV (liste separate da `|`) con errori riga per riga + `data/catalog-template.csv`; `price_checked_at` in `GiftSchema` e avviso >60 giorni; check-catalog stampa le 10 celle più povere.
-**D — Pagine per occasione** (`feat/pagine-idee`): `data/pagine.json` (12 pagine, intro scritte a mano), route statica `/idee/[slug]` senza LLM, JSON-LD ItemList, bottone che apre il gioco precompilato, `sitemap.ts`, `robots.ts`.
-**Poi**: test alla cieca su 30 persone vere (`data/personas.json`), ritocco pesi solo da quei voti; pagina privacy; hosting commerciale; "Chiedi a chi la conosce"; regalo di gruppo; pannello B2B.
+## 9. Backlog in ordine
+**Fatto**: A (push + PR #1), B (UI v2), C (strumenti catalogo), D (pagine per occasione) — vedi PR della sessione 2.
+**Prossimo**:
+1. Aggiornare `next` alla release di sicurezza 16.5.x appena esce (annunciata per il 15/12/2026).
+2. Catalogo vero: link, prezzi verificati (`price_checked_at`), immagini; celle ancora povere in `npm run catalog:check`.
+3. Test alla cieca su 30 persone vere (`data/personas.json`), ritocco pesi solo da quei voti.
+4. Pagina privacy e cookie; hosting commerciale (Vercel Pro o Cloudflare Workers); `NEXT_PUBLIC_SITE_URL`.
+5. Poi: "Chiedi a chi la conosce", regalo di gruppo, pannello B2B; immagine di anteprima (`opengraph-image`) per le pagine /idee; ridurre `images.remotePatterns` ai domini dei negozi usati.
 
 ## 10. Problemi aperti
-- **Catalogo**: 54 prodotti di esempio, nessun link/prezzo verificato. 27% delle combinazioni riceve <5 idee. Servono ~250 prodotti, priorità "fino a 20 €" e "100–250 €", e consegna rapida/digitale. È il lavoro che conta di più (lo fa l'utente; tu fornisci gli strumenti).
+- **Catalogo**: 103 prodotti di esempio (54 + 49 della sessione 2, tipi di prodotto generici, senza marche), nessun link/prezzo verificato. Combinazioni con <8 candidati: 5/600. Servono ~250 prodotti veri; celle più povere: oltre 250 € e digitale 100–250 €. È il lavoro che conta di più (lo fa l'utente; gli strumenti CSV ci sono).
 - Senza testo libero i risultati dipendono quasi solo dall'archetipo.
-- Font Google caricati via `<link>` (da sostituire con `next/font`).
 - Cache e rate limit sono in memoria per istanza (ok per MVP, non per scala).
 
 ## 11. Cose che servono all'utente (non a te)
