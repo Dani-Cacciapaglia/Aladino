@@ -2004,5 +2004,2122 @@
     "merchant": null,
     "image_url": null,
     "active": true
+  },
+  {
+    "id": "kit-erbe-aromatiche-cucina",
+    "name": "Kit di erbe aromatiche da davanzale",
+    "description": "Tre vasetti in fibra, terriccio e semi di basilico, timo ed erba cipollina, con le istruzioni per la prima raccolta in cucina.",
+    "category": "fai_da_te",
+    "price_min": 12,
+    "price_max": 18,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.6,
+      "stratega": 0.3,
+      "custode": 0.75,
+      "sognatore": 0.4
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "giardinaggio",
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Tra tre settimane il suo basilico non arriverà dal supermercato: un piccolo orto che sta su un davanzale e finisce dritto nel piatto.",
+    "keywords": [
+      "erbe",
+      "basilico",
+      "semi",
+      "davanzale",
+      "aromatiche"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "kit-ricamo-moderno",
+    "name": "Kit di ricamo moderno per principianti",
+    "description": "Telaio in legno, tela con disegno stampato, matassine di cotone colorato e un ago: punti spiegati passo passo, si finisce in una sera.",
+    "category": "fai_da_te",
+    "price_min": 14,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.9,
+      "stratega": 0.25,
+      "custode": 0.6,
+      "sognatore": 0.6
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "artigianato",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "secret_santa",
+      "festa_mamma",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Una sera, un telaio e un disegno che diventa suo punto dopo punto: il ricamo senza l'aria da corredo della nonna.",
+    "keywords": [
+      "ricamo",
+      "telaio",
+      "punto",
+      "cucito",
+      "filo"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "kit-origami-carta-washi",
+    "name": "Kit di origami con carta washi",
+    "description": "Cento fogli di carta giapponese decorata e un libretto con venti modelli, dalla gru classica ai fiori che si incastrano.",
+    "category": "fai_da_te",
+    "price_min": 10,
+    "price_max": 16,
+    "archetypes": {
+      "esploratore": 0.25,
+      "creativo": 0.85,
+      "stratega": 0.55,
+      "custode": 0.4,
+      "sognatore": 0.65
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "artigianato",
+      "giappone",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Cento fogli che diventano gru, fiori e scatoline: un passatempo da mani pazienti, che lascia piccoli oggetti in giro per casa.",
+    "keywords": [
+      "origami",
+      "carta",
+      "washi",
+      "gru",
+      "piegare"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "kit-lievito-madre",
+    "name": "Kit per il lievito madre",
+    "description": "Lievito madre essiccato da rinfrescare, barattolo in vetro con elastico segna-livello e una guida ai primi pani, pizze e focacce.",
+    "category": "fai_da_te",
+    "price_min": 12,
+    "price_max": 19,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.75,
+      "stratega": 0.5,
+      "custode": 0.8,
+      "sognatore": 0.3
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Un barattolo da accudire e un primo pane da sfornare: per chi in cucina non si accontenta della ricetta veloce.",
+    "keywords": [
+      "lievito",
+      "pane",
+      "pizza",
+      "focaccia",
+      "impasto"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "kit-calligrafia-pennino",
+    "name": "Kit di calligrafia con pennino",
+    "description": "Asta in legno, tre pennini, inchiostro nero e un quaderno di esercizi per imparare il corsivo inglese e le lettere decorate.",
+    "category": "fai_da_te",
+    "price_min": 15,
+    "price_max": 22,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.85,
+      "stratega": 0.4,
+      "custode": 0.45,
+      "sognatore": 0.75
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "scrittura",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "secret_santa",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Pennino, inchiostro e un quaderno di esercizi: in qualche settimana anche la lista della spesa avrà una grafia da invidiare.",
+    "keywords": [
+      "calligrafia",
+      "pennino",
+      "inchiostro",
+      "lettering",
+      "scrittura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "spezie-dal-mondo",
+    "name": "Viaggio di spezie dal mondo",
+    "description": "Sei barattolini di spezie e miscele (ras el hanout, garam masala, shichimi, za'atar, pepe di Timut, paprika affumicata) con una ricetta per ciascuna.",
+    "category": "da_gustare",
+    "price_min": 14,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.85,
+      "creativo": 0.6,
+      "stratega": 0.3,
+      "custode": 0.5,
+      "sognatore": 0.45
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "natale",
+      "grazie"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Sei paesi in sei barattoli, ognuno con la sua ricetta: per chi in cucina viaggia anche quando resta a casa.",
+    "keywords": [
+      "spezie",
+      "curry",
+      "ricette",
+      "sapori",
+      "mondo"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "trio-mieli-monoflora",
+    "name": "Trio di mieli monoflora",
+    "description": "Tre vasetti da apicoltori italiani (castagno, acacia, corbezzolo) con una scheda che racconta come cambiano colore, profumo e abbinamenti.",
+    "category": "da_gustare",
+    "price_min": 12,
+    "price_max": 18,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.2,
+      "stratega": 0.25,
+      "custode": 0.8,
+      "sognatore": 0.45
+    },
+    "risk": 1,
+    "contains": [
+      "dolci"
+    ],
+    "interests": [
+      "cucina",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "grazie",
+      "secret_santa",
+      "festa_mamma",
+      "festa_papa"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Tre mieli che sembrano tre cose diverse, dal più delicato al quasi amaro: un assaggio di campagna da fare a colazione.",
+    "keywords": [
+      "miele",
+      "apicoltura",
+      "castagno",
+      "acacia",
+      "colazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "caffe-specialty-monorigine",
+    "name": "Caffè specialty monorigine da torrefazione artigianale",
+    "description": "Due pacchi da 250 g di caffè di singola origine, tostati da una piccola torrefazione, con le note di degustazione e la macinatura scelta per la sua moka.",
+    "category": "da_gustare",
+    "price_min": 15,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.45,
+      "creativo": 0.3,
+      "stratega": 0.45,
+      "custode": 0.65,
+      "sognatore": 0.4
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "caffe_te"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "grazie",
+      "festa_papa",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Un caffè che sa di frutta o di cacao a seconda di dove nasce: la sua moka di ogni mattina, ma con una storia dentro.",
+    "keywords": [
+      "caffè",
+      "moka",
+      "espresso",
+      "torrefazione",
+      "chicchi"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "crema-pistacchio-bronte",
+    "name": "Crema di pistacchio di Bronte",
+    "description": "Vasetto di crema spalmabile con il 40% di pistacchio verde di Bronte DOP, senza olio di palma, da un laboratorio siciliano.",
+    "category": "da_gustare",
+    "price_min": 10,
+    "price_max": 16,
+    "archetypes": {
+      "esploratore": 0.35,
+      "creativo": 0.25,
+      "stratega": 0.2,
+      "custode": 0.7,
+      "sognatore": 0.5
+    },
+    "risk": 1,
+    "contains": [
+      "dolci"
+    ],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "grazie",
+      "compleanno",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Un vasetto che non arriva al weekend: il pistacchio siciliano vero, quello che rende difficile tornare alle creme da scaffale.",
+    "keywords": [
+      "pistacchio",
+      "crema",
+      "sicilia",
+      "bronte",
+      "spalmabile"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "salse-piccanti-artigianali",
+    "name": "Tris di salse piccanti artigianali",
+    "description": "Tre salse di peperoncini coltivati in Calabria, dalla più gentile alla più feroce, con una scala di piccantezza sull'etichetta.",
+    "category": "da_gustare",
+    "price_min": 15,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.35,
+      "stratega": 0.35,
+      "custode": 0.4,
+      "sognatore": 0.3
+    },
+    "risk": 4,
+    "contains": [],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [
+      "nonno"
+    ],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "festa_papa",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Tre livelli di coraggio in tre bottigliette: un regalo-sfida per chi aggiunge peperoncino a tutto e se ne vanta.",
+    "keywords": [
+      "peperoncino",
+      "piccante",
+      "salsa",
+      "calabria",
+      "hot"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "audiolibri-un-mese",
+    "name": "Un mese di audiolibri illimitati",
+    "description": "Buono digitale per un mese di ascolto illimitato su una piattaforma di audiolibri e podcast in italiano, da attivare quando vuole.",
+    "category": "digitale",
+    "price_min": 10,
+    "price_max": 15,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.3,
+      "stratega": 0.5,
+      "custode": 0.5,
+      "sognatore": 0.85
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "libri"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un mese di storie da ascoltare in macchina, correndo o lavando i piatti: i libri che non ha mai tempo di leggere.",
+    "keywords": [
+      "audiolibro",
+      "ascoltare",
+      "podcast",
+      "storie",
+      "romanzi"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "app-meditazione-tre-mesi",
+    "name": "Tre mesi di meditazione guidata",
+    "description": "Abbonamento di tre mesi a un'app di meditazione con percorsi in italiano su sonno, ansia e concentrazione, sessioni da cinque minuti.",
+    "category": "digitale",
+    "price_min": 15,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.25,
+      "stratega": 0.4,
+      "custode": 0.55,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "benessere"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Cinque minuti al giorno per staccare la testa: un regalo gentile per chi corre sempre e dorme poco.",
+    "keywords": [
+      "meditazione",
+      "mindfulness",
+      "sonno",
+      "relax",
+      "respiro"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "albero-adottato-a-distanza",
+    "name": "Un albero piantato a suo nome",
+    "description": "Un albero piantato in un progetto di riforestazione, con certificato digitale, foto e aggiornamenti su dove cresce e quanta CO2 assorbe.",
+    "category": "digitale",
+    "price_min": 15,
+    "price_max": 25,
+    "archetypes": {
+      "esploratore": 0.65,
+      "creativo": 0.3,
+      "stratega": 0.35,
+      "custode": 0.6,
+      "sognatore": 0.8
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "natura",
+      "giardinaggio"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "natale",
+      "grazie",
+      "laurea",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un albero vero, con le sue foto e la sua crescita da seguire: un regalo che continua a fare qualcosa anche quando la festa è finita.",
+    "keywords": [
+      "albero",
+      "riforestazione",
+      "ambiente",
+      "foresta",
+      "natura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "enigmi-settimanali-email",
+    "name": "Un enigma a settimana per tre mesi",
+    "description": "Abbonamento a una serie di enigmi e rompicapi a tema giallo, uno a settimana per email, con indizi e soluzione la settimana dopo.",
+    "category": "digitale",
+    "price_min": 12,
+    "price_max": 18,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.35,
+      "stratega": 0.95,
+      "custode": 0.4,
+      "sognatore": 0.55
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "giochi",
+      "libri"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "secret_santa",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Ogni lunedì un caso da risolvere: per la persona che finisce i gialli a metà libro perché ha già capito chi è stato.",
+    "keywords": [
+      "enigmi",
+      "rompicapo",
+      "giallo",
+      "indovinelli",
+      "mistero"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "lezione-giapponese-online",
+    "name": "Prima lezione di giapponese online",
+    "description": "Una lezione individuale di 50 minuti con un insegnante madrelingua: hiragana, saluti e una frase da ordinare al ristorante giapponese.",
+    "category": "digitale",
+    "price_min": 15,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.75,
+      "creativo": 0.4,
+      "stratega": 0.55,
+      "custode": 0.3,
+      "sognatore": 0.7
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "giappone",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "nessuna",
+      "laurea"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Cinquanta minuti con un insegnante madrelingua per smettere di dire 'un giorno imparo il giapponese' e cominciare davvero.",
+    "keywords": [
+      "giapponese",
+      "lingua",
+      "lezione",
+      "hiragana",
+      "giappone"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "ingresso-planetario",
+    "name": "Serata al planetario",
+    "description": "Biglietto per uno spettacolo sotto la cupola di un planetario, con osservazione al telescopio nelle sere serene.",
+    "category": "esperienza",
+    "price_min": 8,
+    "price_max": 15,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.3,
+      "stratega": 0.5,
+      "custode": 0.45,
+      "sognatore": 0.9
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "scienza"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "nessuna",
+      "secret_santa"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un'ora sotto un cielo che non si vede più dalla città: per chi alza sempre gli occhi quando si spengono le luci.",
+    "keywords": [
+      "planetario",
+      "stelle",
+      "cielo",
+      "astronomia",
+      "telescopio"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "lezione-prova-yoga",
+    "name": "Lezione di yoga in studio",
+    "description": "Ingresso a una lezione di yoga per principianti in uno studio vicino, tappetino incluso, da prenotare quando vuole.",
+    "category": "esperienza",
+    "price_min": 10,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.2,
+      "stratega": 0.3,
+      "custode": 0.55,
+      "sognatore": 0.55
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "benessere",
+      "sport"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un'ora per provare senza impegno: lo yoga che rimanda da mesi, finalmente con una data sul calendario.",
+    "keywords": [
+      "yoga",
+      "lezione",
+      "respiro",
+      "tappetino",
+      "benessere"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "serata-ludoteca",
+    "name": "Serata in un locale di giochi da tavolo",
+    "description": "Ingresso per due a un pub-ludoteca con centinaia di giochi da tavolo e un game master che spiega le regole.",
+    "category": "esperienza",
+    "price_min": 10,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.35,
+      "stratega": 0.9,
+      "custode": 0.6,
+      "sognatore": 0.35
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "giochi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "secret_santa",
+      "nessuna",
+      "grazie"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Centinaia di scatole e qualcuno che spiega le regole al posto vostro: una serata di strategia, sfide e rivincite.",
+    "keywords": [
+      "giochi",
+      "tavolo",
+      "ludoteca",
+      "serata",
+      "sfida"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "segnalibro-pelle-iniziali",
+    "name": "Segnalibro in pelle con iniziali",
+    "description": "Segnalibro in cuoio conciato al vegetale, cucito a mano, con le iniziali impresse a caldo.",
+    "category": "personalizzato",
+    "price_min": 12,
+    "price_max": 18,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.35,
+      "stratega": 0.35,
+      "custode": 0.55,
+      "sognatore": 0.85
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "libri"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "secret_santa",
+      "grazie",
+      "nessuna"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Un segnalibro che invecchia bene, con le sue iniziali impresse: per chi ha sempre un libro iniziato sul comodino.",
+    "keywords": [
+      "segnalibro",
+      "pelle",
+      "iniziali",
+      "libri",
+      "lettura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "portachiavi-coordinate",
+    "name": "Portachiavi con le coordinate di un posto",
+    "description": "Targhetta in ottone con le coordinate geografiche di un luogo che conta (casa, il primo incontro, una vetta) incise a laser.",
+    "category": "personalizzato",
+    "price_min": 12,
+    "price_max": 18,
+    "archetypes": {
+      "esploratore": 0.65,
+      "creativo": 0.2,
+      "stratega": 0.3,
+      "custode": 0.75,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "viaggi",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "anniversario",
+      "compleanno",
+      "san_valentino",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Due numeri che solo voi sapete leggere: le coordinate di un posto che conta, sempre in tasca.",
+    "keywords": [
+      "coordinate",
+      "portachiavi",
+      "ottone",
+      "luogo",
+      "incisione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "etichette-dispensa-nome",
+    "name": "Etichette per la dispensa con il suo nome",
+    "description": "Venti etichette in carta resistente all'acqua per barattoli e conserve, con nome della cucina e illustrazioni ad acquerello.",
+    "category": "personalizzato",
+    "price_min": 10,
+    "price_max": 15,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.55,
+      "stratega": 0.45,
+      "custode": 0.8,
+      "sognatore": 0.35
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "casa"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "grazie",
+      "festa_mamma",
+      "nessuna"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "La dispensa ordinata come in una bottega, con le etichette che portano il suo nome: per chi fa conserve e marmellate.",
+    "keywords": [
+      "etichette",
+      "dispensa",
+      "barattoli",
+      "conserve",
+      "marmellata"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "carte-domande-conversazione",
+    "name": "Mazzo di carte per conversazioni vere",
+    "description": "Cento carte con domande per cene e serate tra amici o in coppia, divise per livello: dalla leggera alla molto personale.",
+    "category": "oggetto",
+    "price_min": 15,
+    "price_max": 20,
+    "archetypes": {
+      "esploratore": 0.35,
+      "creativo": 0.35,
+      "stratega": 0.45,
+      "custode": 0.75,
+      "sognatore": 0.7
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "giochi",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "anniversario",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Per la persona che a cena fa sempre la domanda giusta: cento spunti per serate in cui si parla davvero.",
+    "keywords": [
+      "carte",
+      "domande",
+      "conversazione",
+      "cena",
+      "gioco"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "borraccia-termica-acciaio",
+    "name": "Borraccia termica in acciaio",
+    "description": "Borraccia da mezzo litro in acciaio a doppia parete: dodici ore caldo, ventiquattro freddo, tappo che non perde in borsa.",
+    "category": "oggetto",
+    "price_min": 15,
+    "price_max": 25,
+    "archetypes": {
+      "esploratore": 0.85,
+      "creativo": 0.15,
+      "stratega": 0.45,
+      "custode": 0.4,
+      "sognatore": 0.25
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "natura",
+      "sport",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "compleanno",
+      "laurea",
+      "nessuna"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Tè caldo in cima al sentiero, acqua fresca dopo la corsa: un oggetto semplice che la seguirà ovunque.",
+    "keywords": [
+      "borraccia",
+      "termica",
+      "trekking",
+      "acqua",
+      "escursione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "corso-lingua-online-anno",
+    "name": "Un anno di corso di lingua online",
+    "description": "Abbonamento annuale a una scuola online con lezioni di gruppo dal vivo e conversazione con insegnanti madrelingua, livello a scelta.",
+    "category": "digitale",
+    "price_min": 110,
+    "price_max": 180,
+    "archetypes": {
+      "esploratore": 0.8,
+      "creativo": 0.35,
+      "stratega": 0.65,
+      "custode": 0.3,
+      "sognatore": 0.55
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "viaggi",
+      "storia_cultura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "natale",
+      "nessuna"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un anno per arrivare al prossimo viaggio parlando la lingua del posto, non indicando i piatti sul menù.",
+    "keywords": [
+      "lingua",
+      "inglese",
+      "spagnolo",
+      "corso",
+      "conversazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "masterclass-annuale",
+    "name": "Un anno di masterclass online",
+    "description": "Accesso annuale a una piattaforma di videocorsi tenuti da professionisti: cucina, scrittura, fotografia, musica, design.",
+    "category": "digitale",
+    "price_min": 120,
+    "price_max": 200,
+    "archetypes": {
+      "esploratore": 0.45,
+      "creativo": 0.75,
+      "stratega": 0.6,
+      "custode": 0.35,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "scrittura",
+      "fotografia",
+      "cucina",
+      "musica"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "natale"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un anno per imparare dai migliori quello che le piace: oggi la fotografia, domani magari la scrittura.",
+    "keywords": [
+      "masterclass",
+      "videocorsi",
+      "imparare",
+      "corso",
+      "online"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "corso-fotografia-mentore",
+    "name": "Corso online di fotografia con un mentore",
+    "description": "Otto settimane di lezioni online e revisioni personali degli scatti con un fotografo professionista, per uscire dalla modalità automatica.",
+    "category": "digitale",
+    "price_min": 150,
+    "price_max": 250,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.75,
+      "stratega": 0.55,
+      "custode": 0.3,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "fotografia",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "natale"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Otto settimane con qualcuno che guarda davvero le sue foto e dice cosa cambiare: il salto da 'scatto carino' a fotografia.",
+    "keywords": [
+      "fotografia",
+      "corso",
+      "mentore",
+      "reflex",
+      "scatti"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "telaio-tessitura-tavolo",
+    "name": "Telaio da tavolo per tessere",
+    "description": "Telaio a pettine liccio in legno di betulla, filati di lana e un corso video per tessere sciarpe, tovagliette e arazzi.",
+    "category": "fai_da_te",
+    "price_min": 100,
+    "price_max": 170,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.95,
+      "stratega": 0.35,
+      "custode": 0.6,
+      "sognatore": 0.65
+    },
+    "risk": 3,
+    "contains": [
+      "ingombrante"
+    ],
+    "interests": [
+      "artigianato",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "natale",
+      "nessuna"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Un telaio vero, non un giocattolo: le sue prossime sciarpe avranno un'etichetta sola, la sua.",
+    "keywords": [
+      "telaio",
+      "tessitura",
+      "lana",
+      "filati",
+      "sciarpa"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "kit-intaglio-legno",
+    "name": "Kit da intaglio del legno con coltelli forgiati",
+    "description": "Tre coltelli da intaglio forgiati a mano, guanto antitaglio, blocchi di tiglio e un corso video per cucchiai e piccoli animali.",
+    "category": "fai_da_te",
+    "price_min": 90,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.55,
+      "creativo": 0.85,
+      "stratega": 0.35,
+      "custode": 0.45,
+      "sognatore": 0.5
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "artigianato",
+      "natura"
+    ],
+    "not_for": [
+      "figlio"
+    ],
+    "occasions": [
+      "compleanno",
+      "festa_papa",
+      "natale",
+      "nessuna"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Coltelli veri e legno di tiglio: per chi rientra da ogni passeggiata con un pezzo di ramo 'che può diventare qualcosa'.",
+    "keywords": [
+      "intaglio",
+      "legno",
+      "coltelli",
+      "cucchiai",
+      "scultura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "torchio-pasta-trafila-bronzo",
+    "name": "Torchio per pasta con trafile al bronzo",
+    "description": "Torchio manuale in ottone e acciaio con sei trafile al bronzo (bigoli, maccheroni, paccheri) e un ricettario di sughi regionali.",
+    "category": "fai_da_te",
+    "price_min": 110,
+    "price_max": 180,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.8,
+      "stratega": 0.45,
+      "custode": 0.85,
+      "sognatore": 0.3
+    },
+    "risk": 2,
+    "contains": [
+      "ingombrante"
+    ],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "festa_papa",
+      "festa_mamma"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Pasta ruvida come in trattoria, fatta in casa la domenica: per chi la pasta fresca la fa già e vuole il livello successivo.",
+    "keywords": [
+      "pasta",
+      "torchio",
+      "trafila",
+      "bigoli",
+      "pasta fresca"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "tornio-ceramica-tavolo",
+    "name": "Tornio da ceramica da tavolo",
+    "description": "Tornio elettrico compatto per principianti, con 10 kg di argilla, attrezzi e un corso video: si usa in casa, senza forno, con argilla autoindurente.",
+    "category": "fai_da_te",
+    "price_min": 180,
+    "price_max": 320,
+    "archetypes": {
+      "esploratore": 0.25,
+      "creativo": 0.95,
+      "stratega": 0.35,
+      "custode": 0.5,
+      "sognatore": 0.7
+    },
+    "risk": 4,
+    "contains": [
+      "ingombrante",
+      "tecnologia"
+    ],
+    "interests": [
+      "artigianato",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "natale"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Il corso di ceramica le è piaciuto troppo? Ora il tornio ce l'ha in casa, e le tazze storte saranno solo le prime.",
+    "keywords": [
+      "tornio",
+      "ceramica",
+      "argilla",
+      "vasi",
+      "modellare"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "formaggi-alpeggio-box",
+    "name": "Box di formaggi d'alpeggio",
+    "description": "Cinque formaggi di piccoli caseifici di montagna, stagionati da 6 a 36 mesi, con mostarde abbinate e la storia di ogni malga.",
+    "category": "da_gustare",
+    "price_min": 80,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.25,
+      "stratega": 0.35,
+      "custode": 0.75,
+      "sognatore": 0.35
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "festa_papa",
+      "grazie",
+      "compleanno"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Cinque malghe in una scatola, dal formaggio giovane a quello che si sbriciola: una degustazione da fare con calma, con il vino giusto.",
+    "keywords": [
+      "formaggi",
+      "alpeggio",
+      "malga",
+      "stagionato",
+      "montagna"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "caffe-sei-mesi-abbonamento",
+    "name": "Sei mesi di caffè specialty a casa",
+    "description": "Abbonamento di sei mesi: ogni mese un caffè diverso da una torrefazione artigianale, macinato per la sua macchina, con note di degustazione.",
+    "category": "da_gustare",
+    "price_min": 100,
+    "price_max": 160,
+    "archetypes": {
+      "esploratore": 0.55,
+      "creativo": 0.3,
+      "stratega": 0.45,
+      "custode": 0.6,
+      "sognatore": 0.45
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "caffe_te"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "festa_papa",
+      "grazie"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Un caffè nuovo ogni mese per sei mesi: il rito della mattina che diventa un piccolo giro del mondo.",
+    "keywords": [
+      "caffè",
+      "abbonamento",
+      "torrefazione",
+      "specialty",
+      "moka"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "aceto-balsamico-tradizionale",
+    "name": "Aceto balsamico tradizionale di Modena DOP",
+    "description": "Bottiglietta da 100 ml di aceto balsamico tradizionale invecchiato almeno 25 anni in botti di legni diversi, in confezione con contagocce.",
+    "category": "da_gustare",
+    "price_min": 110,
+    "price_max": 180,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.25,
+      "stratega": 0.4,
+      "custode": 0.75,
+      "sognatore": 0.45
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "storia_cultura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "grazie",
+      "anniversario",
+      "festa_papa"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Venticinque anni di botti per poche gocce sul parmigiano: un regalo che si usa con lentezza e si ricorda a lungo.",
+    "keywords": [
+      "balsamico",
+      "aceto",
+      "modena",
+      "dop",
+      "invecchiato"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "gin-artigianali-italiani",
+    "name": "Selezione di gin artigianali italiani",
+    "description": "Quattro bottiglie da 20 cl di distillerie italiane (botaniche alpine, agrumi siciliani, mediterraneo, lavanda) con toniche abbinate.",
+    "category": "da_gustare",
+    "price_min": 90,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.55,
+      "creativo": 0.4,
+      "stratega": 0.35,
+      "custode": 0.45,
+      "sognatore": 0.4
+    },
+    "risk": 3,
+    "contains": [
+      "alcol"
+    ],
+    "interests": [
+      "vino_birra"
+    ],
+    "not_for": [
+      "figlio",
+      "collega"
+    ],
+    "occasions": [
+      "compleanno",
+      "natale",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Quattro gin, quattro paesaggi italiani dentro un bicchiere: per chi il gin tonic lo prende sul serio.",
+    "keywords": [
+      "gin",
+      "tonica",
+      "distilleria",
+      "cocktail",
+      "botaniche"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "ritratto-olio-commissione",
+    "name": "Ritratto a olio su commissione",
+    "description": "Ritratto dipinto a mano su tela 30×40 da una fotografia, da un pittore che invia lo schizzo per l'approvazione prima di procedere.",
+    "category": "personalizzato",
+    "price_min": 150,
+    "price_max": 250,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.6,
+      "stratega": 0.25,
+      "custode": 0.8,
+      "sognatore": 0.85
+    },
+    "risk": 4,
+    "contains": [],
+    "interests": [
+      "arte",
+      "famiglia"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "compleanno",
+      "festa_mamma",
+      "festa_papa",
+      "natale"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "Non una foto stampata su tela: un pittore vero, settimane di lavoro e un quadro da appendere dove si guarda ogni giorno.",
+    "keywords": [
+      "ritratto",
+      "olio",
+      "quadro",
+      "pittore",
+      "tela"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "gioiello-impronta-incisa",
+    "name": "Ciondolo in argento con un'impronta incisa",
+    "description": "Ciondolo in argento 925 con inciso un dettaglio scelto da te: un'impronta digitale, una scrittura a mano, il disegno di un bambino.",
+    "category": "personalizzato",
+    "price_min": 100,
+    "price_max": 180,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.4,
+      "stratega": 0.2,
+      "custode": 0.9,
+      "sognatore": 0.8
+    },
+    "risk": 3,
+    "contains": [
+      "vestiti"
+    ],
+    "interests": [
+      "famiglia",
+      "moda"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "san_valentino",
+      "festa_mamma",
+      "natale"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "La scrittura di qualcuno che ama, incisa nell'argento: un gioiello che dice una cosa sola, e la dice a lei.",
+    "keywords": [
+      "ciondolo",
+      "argento",
+      "impronta",
+      "gioiello",
+      "incisione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "libro-foto-rilegato-lino",
+    "name": "Libro fotografico rilegato a mano in lino",
+    "description": "Album da 40 pagine in carta fotografica opaca, copertina in lino con titolo impresso, rilegato a mano da una legatoria.",
+    "category": "personalizzato",
+    "price_min": 100,
+    "price_max": 160,
+    "archetypes": {
+      "esploratore": 0.45,
+      "creativo": 0.35,
+      "stratega": 0.3,
+      "custode": 0.9,
+      "sognatore": 0.7
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "famiglia",
+      "fotografia",
+      "viaggi"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "natale",
+      "festa_mamma",
+      "festa_papa",
+      "compleanno"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "Le foto che stanno solo nel telefono, finalmente in un libro che si sfoglia sul divano: un anno, un viaggio, una vita insieme.",
+    "keywords": [
+      "album",
+      "foto",
+      "libro",
+      "ricordi",
+      "rilegato"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "romanzo-personalizzato",
+    "name": "Un romanzo breve con loro come protagonisti",
+    "description": "Un racconto illustrato di 60 pagine scritto da un autore su misura, a partire da un questionario su persone, luoghi e aneddoti veri.",
+    "category": "personalizzato",
+    "price_min": 110,
+    "price_max": 170,
+    "archetypes": {
+      "esploratore": 0.35,
+      "creativo": 0.45,
+      "stratega": 0.3,
+      "custode": 0.75,
+      "sognatore": 0.95
+    },
+    "risk": 4,
+    "contains": [],
+    "interests": [
+      "libri",
+      "famiglia"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "san_valentino",
+      "compleanno",
+      "natale"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "Un libro in cui i protagonisti siete voi, con gli aneddoti che solo voi conoscete: commovente se lo sceglie la persona giusta.",
+    "keywords": [
+      "racconto",
+      "romanzo",
+      "libro",
+      "storia",
+      "protagonisti"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "volo-mongolfiera",
+    "name": "Volo in mongolfiera all'alba",
+    "description": "Un'ora di volo in mongolfiera su colline o vigneti, con brindisi all'atterraggio e attestato di volo; buono valido un anno.",
+    "category": "esperienza",
+    "price_min": 220,
+    "price_max": 380,
+    "archetypes": {
+      "esploratore": 0.95,
+      "creativo": 0.3,
+      "stratega": 0.25,
+      "custode": 0.45,
+      "sognatore": 0.9
+    },
+    "risk": 5,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "viaggi",
+      "natura",
+      "fotografia"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "compleanno",
+      "laurea",
+      "san_valentino"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un'alba vista da sopra, in silenzio, sospesi su colline e vigneti: uno di quei regali che si raccontano per anni.",
+    "keywords": [
+      "mongolfiera",
+      "volo",
+      "alba",
+      "cielo",
+      "avventura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "weekend-vela-corso",
+    "name": "Weekend di corso di vela",
+    "description": "Due giorni in barca con un istruttore: nodi, manovre, prime virate al timone e notte in rada; vitto e alloggio a bordo inclusi.",
+    "category": "esperienza",
+    "price_min": 250,
+    "price_max": 420,
+    "archetypes": {
+      "esploratore": 0.95,
+      "creativo": 0.25,
+      "stratega": 0.55,
+      "custode": 0.3,
+      "sognatore": 0.65
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "viaggi",
+      "sport",
+      "natura"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "compleanno",
+      "laurea",
+      "anniversario"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Due giorni a imparare a governare una barca e una notte in rada: per chi guarda le vele all'orizzonte e pensa 'un giorno'.",
+    "keywords": [
+      "vela",
+      "barca",
+      "mare",
+      "corso",
+      "skipper"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "giornata-cucina-chef",
+    "name": "Una giornata in cucina con uno chef",
+    "description": "Mezza giornata nella cucina di un ristorante con lo chef e la brigata, dalla spesa al servizio, con pranzo finale al tavolo dello chef.",
+    "category": "esperienza",
+    "price_min": 250,
+    "price_max": 400,
+    "archetypes": {
+      "esploratore": 0.55,
+      "creativo": 0.75,
+      "stratega": 0.4,
+      "custode": 0.5,
+      "sognatore": 0.45
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "compleanno",
+      "anniversario",
+      "laurea",
+      "festa_papa"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Dall'altra parte del passe, con la brigata che corre: per chi cucina bene e vuole vedere come si fa davvero.",
+    "keywords": [
+      "chef",
+      "cucina",
+      "ristorante",
+      "brigata",
+      "stellato"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "macchina-espresso-leva",
+    "name": "Macchina per espresso a leva manuale",
+    "description": "Macchina a leva in acciaio, senza pompa elettrica: pressione regolata a mano, espresso da bar e un oggetto bello da tenere in vista.",
+    "category": "oggetto",
+    "price_min": 250,
+    "price_max": 450,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.45,
+      "stratega": 0.7,
+      "custode": 0.65,
+      "sognatore": 0.35
+    },
+    "risk": 3,
+    "contains": [
+      "ingombrante"
+    ],
+    "interests": [
+      "caffe_te",
+      "casa"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "festa_papa",
+      "anniversario"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "L'espresso come lo faceva il barista di una volta, tirato a mano: per chi beve il caffè come un rito, non come carburante.",
+    "keywords": [
+      "espresso",
+      "leva",
+      "caffè",
+      "macchina",
+      "barista"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "giradischi-casse",
+    "name": "Giradischi con casse amplificate",
+    "description": "Giradischi a trazione a cinghia con testina di buona qualità e due casse da scaffale amplificate: si collega e suona, senza altro.",
+    "category": "oggetto",
+    "price_min": 250,
+    "price_max": 400,
+    "archetypes": {
+      "esploratore": 0.25,
+      "creativo": 0.35,
+      "stratega": 0.35,
+      "custode": 0.6,
+      "sognatore": 0.85
+    },
+    "risk": 2,
+    "contains": [
+      "tecnologia",
+      "ingombrante"
+    ],
+    "interests": [
+      "musica"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "anniversario",
+      "laurea"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Per chi i vinili li compra già, o li ha in cantina dai genitori: finalmente qualcosa di decente su cui farli girare.",
+    "keywords": [
+      "giradischi",
+      "vinili",
+      "casse",
+      "dischi",
+      "musica"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "telescopio-dobson",
+    "name": "Telescopio dobsoniano per il cielo profondo",
+    "description": "Telescopio da 150 mm su montatura dobsoniana, facile da puntare senza elettronica, con oculari e una guida delle stagioni del cielo.",
+    "category": "oggetto",
+    "price_min": 280,
+    "price_max": 420,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.2,
+      "stratega": 0.75,
+      "custode": 0.3,
+      "sognatore": 0.9
+    },
+    "risk": 3,
+    "contains": [
+      "ingombrante"
+    ],
+    "interests": [
+      "scienza"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Gli anelli di Saturno visti con i propri occhi, la prima volta, dal balcone: un regalo che fa dire 'vieni a vedere' a tutta la famiglia.",
+    "keywords": [
+      "telescopio",
+      "stelle",
+      "pianeti",
+      "saturno",
+      "astronomia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "macchina-cucire-principianti",
+    "name": "Macchina da cucire con corso di sartoria",
+    "description": "Macchina da cucire meccanica affidabile e quattro lezioni di sartoria in un laboratorio: orli, cerniere e un primo capo su misura.",
+    "category": "fai_da_te",
+    "price_min": 250,
+    "price_max": 380,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.9,
+      "stratega": 0.45,
+      "custode": 0.65,
+      "sognatore": 0.5
+    },
+    "risk": 3,
+    "contains": [
+      "tecnologia",
+      "ingombrante"
+    ],
+    "interests": [
+      "moda",
+      "artigianato"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "natale",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "La macchina e le prime quattro lezioni: per chi guarda un vestito e pensa 'questo lo saprei rifare, ma meglio'.",
+    "keywords": [
+      "cucito",
+      "macchina da cucire",
+      "sartoria",
+      "orli",
+      "vestiti"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "cassa-vini-cantina-storica",
+    "name": "Cassa di sei vini di una cantina storica",
+    "description": "Sei bottiglie di una cantina familiare (due bianchi, tre rossi, un passito) con le schede di degustazione scritte dall'enologo.",
+    "category": "da_gustare",
+    "price_min": 250,
+    "price_max": 380,
+    "archetypes": {
+      "esploratore": 0.45,
+      "creativo": 0.25,
+      "stratega": 0.45,
+      "custode": 0.7,
+      "sognatore": 0.5
+    },
+    "risk": 2,
+    "contains": [
+      "alcol",
+      "ingombrante"
+    ],
+    "interests": [
+      "vino_birra"
+    ],
+    "not_for": [
+      "figlio"
+    ],
+    "occasions": [
+      "natale",
+      "anniversario",
+      "festa_papa",
+      "grazie",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Sei bottiglie di una sola cantina, dal bianco al passito: una verticale da aprire nelle occasioni giuste dell'anno.",
+    "keywords": [
+      "vino",
+      "cantina",
+      "rossi",
+      "bottiglie",
+      "degustazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "anello-orafo-su-misura",
+    "name": "Anello disegnato con un orafo",
+    "description": "Un incontro con un orafo per disegnare insieme l'anello, poi realizzato a mano in argento o oro, con prova prima della consegna.",
+    "category": "personalizzato",
+    "price_min": 300,
+    "price_max": 600,
+    "archetypes": {
+      "esploratore": 0.25,
+      "creativo": 0.5,
+      "stratega": 0.2,
+      "custode": 0.85,
+      "sognatore": 0.85
+    },
+    "risk": 4,
+    "contains": [
+      "vestiti"
+    ],
+    "interests": [
+      "moda",
+      "famiglia"
+    ],
+    "not_for": [
+      "collega",
+      "amico",
+      "genitore",
+      "figlio",
+      "nonno",
+      "fratello"
+    ],
+    "occasions": [
+      "anniversario",
+      "san_valentino"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "Un anello che non esiste in nessuna vetrina perché l'avete disegnato voi: il regalo per gli anniversari che contano.",
+    "keywords": [
+      "anello",
+      "orafo",
+      "gioiello",
+      "oro",
+      "argento"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "corso-design-online-anno",
+    "name": "Un anno di scuola di design online",
+    "description": "Percorso annuale online di grafica e illustrazione digitale con revisioni settimanali, progetti reali e attestato finale.",
+    "category": "digitale",
+    "price_min": 300,
+    "price_max": 500,
+    "archetypes": {
+      "esploratore": 0.35,
+      "creativo": 0.9,
+      "stratega": 0.6,
+      "custode": 0.25,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "arte",
+      "tecnologia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "laurea",
+      "compleanno",
+      "natale"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un anno di progetti veri e qualcuno che li corregge: per chi disegna già bene e vuole farne un mestiere.",
+    "keywords": [
+      "design",
+      "grafica",
+      "illustrazione",
+      "corso",
+      "portfolio"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
+  },
+  {
+    "id": "olio-adozione-ulivi",
+    "name": "Adozione di un uliveto per un anno",
+    "description": "Adozione di dieci ulivi in un frantoio pugliese: aggiornamenti dal campo, visita al raccolto e 10 litri di olio della propria pianta a casa.",
+    "category": "da_gustare",
+    "price_min": 260,
+    "price_max": 360,
+    "archetypes": {
+      "esploratore": 0.55,
+      "creativo": 0.25,
+      "stratega": 0.35,
+      "custode": 0.8,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "festa_papa",
+      "festa_mamma",
+      "anniversario"
+    ],
+    "delivery": "lenta",
+    "fallback_pitch": "Dieci ulivi che sono suoi, le foto della raccolta e dieci litri del loro olio: un anno di pane e olio con un nome sopra.",
+    "keywords": [
+      "olio",
+      "ulivi",
+      "uliveto",
+      "puglia",
+      "frantoio"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "price_checked_at": null,
+    "active": true
   }
 ]
