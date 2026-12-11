@@ -115,7 +115,7 @@ export function Quiz() {
               autoComplete="off"
               enterKeyHint="next"
               className="min-h-11 rounded-2xl border-[1.5px] border-notte-3 bg-notte-2 px-4 text-base font-normal text-crema placeholder:text-lilla-2"
-              placeholder="Giulia"
+              placeholder="Es. Giulia"
             />
           </label>
           <p id="relazione" className="-mb-2 text-sm font-semibold text-corona">{trimmed ? `Chi è ${trimmed} per te?` : 'Chi è per te?'}</p>

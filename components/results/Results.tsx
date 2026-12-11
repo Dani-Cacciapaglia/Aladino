@@ -1,11 +1,13 @@
 'use client'
 
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
 import { Crown } from '@/components/brand/Crown'
-import { loadAnswers, track } from '@/lib/client/storage'
-import type { AnswersInput, MatchResponse, Pick } from '@/lib/domain/schemas'
+import { ShareList } from './ShareList'
+import { loadAnswers, saveResults, track } from '@/lib/client/storage'
+import { FEEDBACK_REASON_IDS, FEEDBACK_REASONS, type AnswersInput, type FeedbackReason, type MatchResponse, type Pick } from '@/lib/domain/schemas'
 import { ARCHETYPES, CATEGORIES, EXCLUSIONS, INTERESTS, RELATIONS, type Category } from '@/lib/domain/vocabulary'
 
 const TAG_COLORS: Record<Category, string> = {
@@ -45,6 +47,8 @@ export function Results() {
   const [saved, setSaved] = useState<Set<string>>(new Set())
   const [discarded, setDiscarded] = useState<string[]>([])
   const [replacing, setReplacing] = useState<string | null>(null)
+  /** Carta su cui è aperto il "Perché no?" (dopo ↻, prima di sostituire). */
+  const [asking, setAsking] = useState<string | null>(null)
 
   const run = useCallback(async (a: AnswersInput, exclude: string[]) => {
     setState({ kind: 'loading' })
@@ -65,11 +69,21 @@ export function Results() {
     void run(a, [])
   }, [run])
 
-  /** Scarta un regalo e lo sostituisce con il primo nuovo che il Re propone. */
-  async function replace(pick: Pick) {
+  // Il biglietto (/biglietto) legge gli ultimi risultati da questa scheda.
+  const recipientName = answers?.recipient_name?.trim() || undefined
+  useEffect(() => {
+    if (state.kind === 'ready') saveResults({ recipient_name: recipientName, picks: state.data.picks, saved: [...saved] })
+  }, [state, saved, recipientName])
+
+  /**
+   * Scarta un regalo e lo sostituisce con il primo nuovo che il Re propone.
+   * Un solo evento "scartato" per regalo, con il motivo se l'utente l'ha dato.
+   */
+  async function replace(pick: Pick, reason?: FeedbackReason) {
     if (!answers || state.kind !== 'ready') return
+    setAsking(null)
     setReplacing(pick.gift.id)
-    track({ session_id: state.data.session_id, gift_id: pick.gift.id, signal: 'scartato' })
+    track({ session_id: state.data.session_id, gift_id: pick.gift.id, signal: 'scartato', ...(reason ? { reason } : {}) })
     const shown = state.data.picks.map((p) => p.gift.id)
     const exclude = [...new Set([...discarded, ...shown])]
     setDiscarded((d) => [...d, pick.gift.id])
@@ -106,7 +120,7 @@ export function Results() {
     })
   }
 
-  const name = answers?.recipient_name?.trim()
+  const name = recipientName
 
   return (
     <main className="min-h-dvh bg-crema">
@@ -176,6 +190,16 @@ export function Results() {
                     </span>
                     <span className="text-sm font-semibold text-inchiostro">{price(pick.gift)}</span>
                   </div>
+                  {pick.gift.image_url && (
+                    <Image
+                      src={pick.gift.image_url}
+                      alt={pick.gift.name}
+                      width={600}
+                      height={375}
+                      sizes="(max-width: 640px) 100vw, 600px"
+                      className="aspect-[16/10] w-full rounded-2xl bg-sabbia object-cover"
+                    />
+                  )}
                   <h2 className="text-xl font-bold leading-tight">{pick.gift.name}</h2>
                   <p className="text-[15px] leading-relaxed text-inchiostro">{pick.pitch}</p>
                   <div className="mt-1 flex gap-2">
@@ -194,10 +218,14 @@ export function Results() {
                     </button>
                     <button
                       type="button"
-                      onClick={() => void replace(pick)}
+                      onClick={() => setAsking((a) => (a === pick.gift.id ? null : pick.gift.id))}
                       disabled={replacing !== null}
+                      aria-expanded={asking === pick.gift.id}
+                      aria-controls={`perche-no-${pick.gift.id}`}
                       aria-label={`Scarta “${pick.gift.name}” e proponi un'alternativa`}
-                      className="flex size-11 flex-none items-center justify-center rounded-[14px] border-[1.5px] border-sabbia bg-white disabled:opacity-50"
+                      className={`flex size-11 flex-none items-center justify-center rounded-[14px] border-[1.5px] disabled:opacity-50 ${
+                        asking === pick.gift.id ? 'border-notte bg-[#eceff3]' : 'border-sabbia bg-white'
+                      }`}
                     >
                       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4a3d5c" strokeWidth="2" strokeLinecap="round" className={replacing === pick.gift.id ? 'animate-spin' : ''}>
                         <path d="M4 12a8 8 0 0 1 14-5.3M20 4v4h-4M20 12a8 8 0 0 1-14 5.3M4 20v-4h4" />
@@ -219,10 +247,40 @@ export function Results() {
                       </span>
                     )}
                   </div>
+                  {asking === pick.gift.id && (
+                    <div id={`perche-no-${pick.gift.id}`} className="flex flex-col gap-2.5 rounded-2xl bg-[#f6f1ea] p-3.5">
+                      <p className="text-sm font-semibold">Perché no? Il Re impara anche dai no.</p>
+                      <div className="flex flex-wrap gap-2">
+                        {FEEDBACK_REASON_IDS.map((r) => (
+                          <button
+                            key={r}
+                            type="button"
+                            onClick={() => void replace(pick, r)}
+                            className="min-h-11 rounded-full border-[1.5px] border-sabbia bg-white px-3.5 text-sm font-semibold hover:border-notte"
+                          >
+                            {FEEDBACK_REASONS[r]}
+                          </button>
+                        ))}
+                      </div>
+                      <button type="button" onClick={() => void replace(pick)} className="min-h-11 self-start px-1 text-sm font-semibold text-inchiostro underline underline-offset-4">
+                        Cambialo e basta
+                      </button>
+                    </div>
+                  )}
+                  <Link
+                    href={`/biglietto?regalo=${encodeURIComponent(pick.gift.id)}`}
+                    className="inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold text-fiocco-scuro underline-offset-4 hover:underline"
+                  >
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+                      <path d="M4 6h16v12H4zM4 7l8 6 8-6" />
+                    </svg>
+                    Biglietto con il perché
+                  </Link>
                 </motion.article>
               ))}
             </AnimatePresence>
             <div className="flex flex-col gap-2.5 pt-2">
+              {state.data.picks.length > 0 && <ShareList giftIds={state.data.picks.map((p) => p.gift.id)} />}
               <button
                 type="button"
                 onClick={() => answers && void run(answers, [...new Set([...discarded, ...state.data.picks.map((p) => p.gift.id)])])}
