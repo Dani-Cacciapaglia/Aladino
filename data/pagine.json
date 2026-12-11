@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "regalo-sorella-creativa-sotto-100-euro",
+    "title": "Regalo per una sorella creativa sotto i 100 €",
+    "h1": "Per una sorella che ha sempre le mani impegnate",
+    "intro": "Se in casa sua ci sono più barattoli di colori che di spezie, il solito profumo è un'occasione persa. Qui sotto ci sono cinque idee che si usano con le mani e lasciano qualcosa di fatto da lei. Tutte stanno sotto i 100 €.",
+    "answers": {
+      "relation": "fratello",
+      "occasion": "compleanno",
+      "deadline": "settimana",
+      "budget": "b100",
+      "archetype": "creativo",
+      "exclusions": [],
+      "risk": 3
+    },
+    "interests": [
+      "artigianato",
+      "arte"
+    ]
+  },
+  {
+    "slug": "secret-santa-ufficio-sotto-20-euro",
+    "title": "Secret Santa in ufficio sotto i 20 €",
+    "h1": "Secret Santa in ufficio, senza la tazza con la battuta",
+    "intro": "Venti euro, un collega che conosci di vista e il terrore del gadget che finisce in un cassetto. Il Re ha tolto tutto ciò che è kitsch e ha tenuto le idee piccole che si usano davvero. Se sai anche solo una cosa di lui o di lei, fai il gioco: cambia tutto.",
+    "answers": {
+      "relation": "collega",
+      "occasion": "secret_santa",
+      "deadline": "settimana",
+      "budget": "b20",
+      "archetype": "custode",
+      "exclusions": [
+        "kitsch"
+      ],
+      "risk": 2
+    },
+    "interests": []
+  },
+  {
+    "slug": "regalo-papa-che-ama-cucinare",
+    "title": "Regalo per un papà che ama cucinare",
+    "h1": "Per il papà che la domenica occupa la cucina",
+    "intro": "C'è chi cucina per mangiare e chi cucina per dare da mangiare agli altri. Queste idee sono per il secondo tipo: strumenti seri, ingredienti con una storia, niente grembiuli con la scritta. Budget fino a 100 €.",
+    "answers": {
+      "relation": "genitore",
+      "occasion": "festa_papa",
+      "deadline": "settimana",
+      "budget": "b100",
+      "archetype": "custode",
+      "exclusions": [
+        "kitsch"
+      ],
+      "risk": 2
+    },
+    "interests": [
+      "cucina"
+    ]
+  },
+  {
+    "slug": "regalo-anniversario-coppia-avventurosa",
+    "title": "Regalo di anniversario per chi ama l'avventura",
+    "h1": "Anniversario: un ricordo nuovo invece di un oggetto",
+    "intro": "Per chi preferisce uno zaino a una vetrina, il regalo migliore è un giorno da raccontare. Il Re ha scelto esperienze e oggetti per chi parte appena può, tra i 100 e i 250 €. Il secondo posto, di solito, è per te.",
+    "answers": {
+      "relation": "partner",
+      "occasion": "anniversario",
+      "deadline": "calma",
+      "budget": "b250",
+      "archetype": "esploratore",
+      "exclusions": [],
+      "risk": 4
+    },
+    "interests": [
+      "viaggi",
+      "natura"
+    ]
+  },
+  {
+    "slug": "regalo-ultimo-minuto-digitale",
+    "title": "Regali dell'ultimo minuto che arrivano subito",
+    "h1": "È domani. Respira: ecco cosa arriva in tempo",
+    "intro": "Il compleanno è domani e il corriere non fa miracoli. Qui ci sono solo regali digitali o con consegna in un giorno, scelti per non sembrare un ripiego. Nessuno saprà che te ne sei ricordato stamattina.",
+    "answers": {
+      "relation": "amico",
+      "occasion": "compleanno",
+      "deadline": "subito",
+      "budget": "b50",
+      "archetype": "sognatore",
+      "exclusions": [],
+      "risk": 3
+    },
+    "interests": []
+  },
+  {
+    "slug": "regalo-laurea-sotto-50-euro",
+    "title": "Regalo di laurea sotto i 50 €",
+    "h1": "Regalo di laurea: per chi ha appena finito di studiare",
+    "intro": "Dopo anni di esami, l'ultima cosa che vuole è un altro libro di testo. Queste idee sono per una mente che ha bisogno di nuove sfide, anche solo il sabato sera. Tutte sotto i 50 €.",
+    "answers": {
+      "relation": "amico",
+      "occasion": "laurea",
+      "deadline": "settimana",
+      "budget": "b50",
+      "archetype": "stratega",
+      "exclusions": [],
+      "risk": 3
+    },
+    "interests": []
+  },
+  {
+    "slug": "regalo-nonni-natale",
+    "title": "Regalo di Natale per i nonni",
+    "h1": "Per i nonni, che dicono sempre «non mi serve niente»",
+    "intro": "Hanno già tutto, è vero: tranne il tempo con voi e le foto che restano nei telefoni. Il Re ha scelto regali caldi e sicuri, che parlano di famiglia senza diventare sdolcinati. Budget fino a 50 €.",
+    "answers": {
+      "relation": "nonno",
+      "occasion": "natale",
+      "deadline": "settimana",
+      "budget": "b50",
+      "archetype": "custode",
+      "exclusions": [],
+      "risk": 1
+    },
+    "interests": [
+      "famiglia"
+    ]
+  },
+  {
+    "slug": "regalo-mamma-relax",
+    "title": "Regalo per la mamma che non si ferma mai",
+    "h1": "Per la mamma che non si siede mai",
+    "intro": "Se l'ultima volta che si è riposata era in vacanza nel 2019, il regalo giusto è una scusa per fermarsi. Cinque idee per staccare davvero, tra i 50 e i 100 €. Se invece il suo relax è impastare la domenica, il Re ha tenuto anche quello.",
+    "answers": {
+      "relation": "genitore",
+      "occasion": "festa_mamma",
+      "deadline": "settimana",
+      "budget": "b100",
+      "archetype": "custode",
+      "exclusions": [],
+      "risk": 2
+    },
+    "interests": [
+      "benessere"
+    ]
+  },
+  {
+    "slug": "regalo-appassionato-giochi-da-tavolo",
+    "title": "Regalo per chi ama i giochi da tavolo",
+    "h1": "Per chi ha uno scaffale pieno di scatole di giochi",
+    "intro": "Chi gioca sul serio ha già i titoli famosi, quindi il Re ha guardato altrove: enigmi, serate, sfide in compagnia. Budget fino a 50 €, regole spiegate incluse.",
+    "answers": {
+      "relation": "amico",
+      "occasion": "compleanno",
+      "deadline": "settimana",
+      "budget": "b50",
+      "archetype": "stratega",
+      "exclusions": [],
+      "risk": 3
+    },
+    "interests": [
+      "giochi"
+    ]
+  },
+  {
+    "slug": "regalo-natale-per-chi-ha-tutto",
+    "title": "Regalo di Natale per chi ha già tutto",
+    "h1": "Natale, per chi ha già tutto",
+    "intro": "Quando una persona ha tutto, l'oggetto è quasi sempre la risposta sbagliata. Qui ci sono idee che si vivono o si scoprono, scelte per sorprendere. Fino a 100 €.",
+    "answers": {
+      "relation": "amico",
+      "occasion": "natale",
+      "deadline": "settimana",
+      "budget": "b100",
+      "archetype": "sognatore",
+      "exclusions": [],
+      "risk": 4
+    },
+    "interests": []
+  },
+  {
+    "slug": "regalo-san-valentino-sotto-50-euro",
+    "title": "Regalo di San Valentino sotto i 50 €",
+    "h1": "San Valentino sotto i 50 €, senza peluche",
+    "intro": "Niente cuori di peluche e rose in plastica: con 50 € si può dire molto di più, se il regalo parla di voi. Il Re ha scelto idee personali e un paio di sorprese. Il dettaglio che solo tu conosci, mettilo nel gioco.",
+    "answers": {
+      "relation": "partner",
+      "occasion": "san_valentino",
+      "deadline": "settimana",
+      "budget": "b50",
+      "archetype": "sognatore",
+      "exclusions": [
+        "kitsch"
+      ],
+      "risk": 3
+    },
+    "interests": []
+  },
+  {
+    "slug": "regalo-per-chi-legge-tanto",
+    "title": "Regalo per chi legge tantissimo",
+    "h1": "Per chi ha sempre un libro iniziato in borsa",
+    "intro": "Regalare un libro a chi legge tanto è un azzardo: o ce l'ha già, o non è il suo genere. Il Re ha scelto idee intorno alla lettura, non il libro in sé. Budget fino a 50 €.",
+    "answers": {
+      "relation": "amico",
+      "occasion": "compleanno",
+      "deadline": "settimana",
+      "budget": "b50",
+      "archetype": "sognatore",
+      "exclusions": [],
+      "risk": 2
+    },
+    "interests": [
+      "libri"
+    ]
+  }
+]

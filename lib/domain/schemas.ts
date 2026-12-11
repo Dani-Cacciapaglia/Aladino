@@ -79,6 +79,8 @@ export const GiftSchema = z
     affiliate_url: z.url().nullable().default(null),
     merchant: z.string().nullable().default(null),
     image_url: z.url().nullable().default(null),
+    /** Ultimo controllo a mano di prezzo e link (AAAA-MM-GG). Oltre 60 giorni va ricontrollato. */
+    price_checked_at: z.iso.date().nullable().default(null),
     active: z.boolean().default(true),
   })
   .refine((g) => g.price_max >= g.price_min, { message: 'price_max < price_min', path: ['price_max'] })
@@ -127,10 +129,20 @@ export const MatchResponseSchema = z.object({
 })
 export type MatchResponse = z.infer<typeof MatchResponseSchema>
 
+/** Perché un regalo è stato scartato ("Perché no?"). */
+export const FEEDBACK_REASONS = {
+  ce_lha_gia: 'Ce l’ha già',
+  banale: 'Troppo banale',
+  non_suo_stile: 'Non è il suo stile',
+  costa_troppo: 'Costa troppo',
+} as const
+export type FeedbackReason = keyof typeof FEEDBACK_REASONS
+export const FEEDBACK_REASON_IDS = Object.keys(FEEDBACK_REASONS) as [FeedbackReason, ...FeedbackReason[]]
+
 export const FeedbackSchema = z.object({
   session_id: z.string().min(8).max(64),
   gift_id: z.string().min(3).max(80),
   signal: z.enum(['salvato', 'scartato', 'clic_negozio']),
-  reason: z.enum(['ce_lha_gia', 'banale', 'non_suo_stile', 'costa_troppo']).optional(),
+  reason: z.enum(FEEDBACK_REASON_IDS).optional(),
 })
 export type Feedback = z.infer<typeof FeedbackSchema>

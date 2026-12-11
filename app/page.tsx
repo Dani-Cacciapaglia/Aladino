@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Crown } from '@/components/brand/Crown'
 import { OCCASIONS, type Occasion } from '@/lib/domain/vocabulary'
+import { ideaPages } from '@/lib/pages/ideas'
 
 const HIGHLIGHTED: Occasion[] = ['natale', 'compleanno', 'anniversario', 'laurea', 'secret_santa', 'festa_mamma']
 
@@ -28,7 +29,7 @@ export default function Home() {
           </Link>
           <div className="flex flex-wrap items-center gap-6 text-[15px]">
             <a href="#come" className="text-lilla hover:text-corona">Come funziona</a>
-            <a href="#occasioni" className="text-lilla hover:text-corona">Occasioni</a>
+            <Link href="/idee" className="text-lilla hover:text-corona">Idee pronte</Link>
             <Link href="/gioco" className="rounded-full bg-fiocco px-5 py-3 font-semibold text-notte hover:brightness-110">
               Inizia
             </Link>
@@ -38,7 +39,7 @@ export default function Home() {
         <section className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-6 pb-24 pt-12">
           <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-6">
             <p className="self-start rounded-full bg-corona/15 px-3.5 py-2 text-sm font-semibold text-corona">
-              Sei domande · circa 90 secondi · gratis
+              Sette domande · circa 90 secondi · gratis
             </p>
             <h1 className="text-[clamp(44px,6vw,76px)] font-extrabold leading-[0.98] tracking-[-0.035em]">
               Smetti di regalare cose a caso.
@@ -129,6 +130,26 @@ export default function Home() {
             </Link>
           </li>
         </ul>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 pb-16" aria-labelledby="idee-pronte">
+        <h2 id="idee-pronte" className="mb-3 text-[clamp(30px,3.5vw,42px)] font-extrabold">Idee pronte, per chi ha fretta</h2>
+        <p className="mb-7 max-w-2xl text-lg text-inchiostro">Cinque regali già scelti per le situazioni più comuni. Ognuna si apre nel gioco con le risposte già compilate.</p>
+        <ul className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-3.5">
+          {ideaPages()
+            .slice(0, 6)
+            .map((p) => (
+              <li key={p.slug}>
+                <Link href={`/idee/${p.slug}`} className="flex h-full flex-col gap-1.5 rounded-carta border-[1.5px] border-sabbia bg-white p-5 hover:border-notte">
+                  <span className="font-display text-lg font-bold leading-tight">{p.title}</span>
+                  <span className="text-sm text-inchiostro">{p.h1}</span>
+                </Link>
+              </li>
+            ))}
+        </ul>
+        <Link href="/idee" className="mt-5 inline-flex min-h-11 items-center font-semibold text-fiocco-scuro underline-offset-4 hover:underline">
+          Tutte le idee pronte →
+        </Link>
       </section>
 
       <footer className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-6 pb-14 pt-10 text-sm text-inchiostro">

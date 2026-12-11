@@ -52,7 +52,9 @@ function describeProfile(profile: Profile): string {
 
 /** Parole che rendono "personale" una spiegazione per questo profilo. */
 export function personalTerms(profile: Profile, gift: Gift): string[] {
-  const archetype = ARCHETYPES[profile.answers.archetype].label.replace(/^(L'|Il |Lo |La )/, '')
+  // L'id dell'archetipo ('creativo', 'sognatore'…) e non l'etichetta neutra: "Mani creative"
+  // farebbe scattare la regola su "domani", "Cuore di casa" su ogni "a casa".
+  const archetype: string = profile.answers.archetype
   const shared = gift.interests.filter((i) => profile.interests.includes(i)).map((i) => INTERESTS[i])
   return [...profile.anchors, ...shared, archetype, profile.answers.recipient_name ?? ''].filter((t) => t.length >= 3)
 }

@@ -60,12 +60,17 @@ export const DEADLINE_ALLOWS: Record<Deadline, readonly Delivery[]> = {
   calma: ['digitale', 'rapida', 'standard', 'lenta'],
 }
 
+/**
+ * Archetipi in forma neutra (niente "L'Esploratore" / "Il Creativo"): non
+ * indoviniamo il genere di chi riceve il regalo. Gli id restano quelli di
+ * catalogo e SQL.
+ */
 export const ARCHETYPES = {
-  esploratore: { label: "L'Esploratore", scene: 'Su un sentiero o in una città mai vista' },
-  creativo: { label: 'Il Creativo', scene: 'Con le mani in pasta: cucina, colori, argilla' },
-  stratega: { label: 'Lo Stratega', scene: 'Con un piano, un gioco da tavolo, un podcast' },
-  custode: { label: 'Il Custode', scene: 'A casa con le persone a cui tiene' },
-  sognatore: { label: 'Il Sognatore', scene: 'Perso in un libro, un film, una playlist' },
+  esploratore: { label: 'Spirito esploratore', scene: 'Su un sentiero o in una città mai vista' },
+  creativo: { label: 'Mani creative', scene: 'Con le mani in pasta: cucina, colori, argilla' },
+  stratega: { label: 'Mente strategica', scene: 'Con un piano, un gioco da tavolo, un podcast' },
+  custode: { label: 'Cuore di casa', scene: 'A casa con le persone a cui tiene' },
+  sognatore: { label: 'Testa tra le nuvole', scene: 'Tra le pagine di un libro, un film, una playlist' },
 } as const
 export type Archetype = keyof typeof ARCHETYPES
 export const ARCHETYPE_IDS = Object.keys(ARCHETYPES) as [Archetype, ...Archetype[]]
@@ -172,8 +177,8 @@ export const RISK_LABELS: Record<1 | 2 | 3 | 4 | 5, string> = {
   1: 'Vai sul sicuro',
   2: 'Quasi sicuro',
   3: 'Un po’ e un po’',
-  4: 'Sorprendila',
-  5: 'Stupiscila davvero',
+  4: 'Voglio sorprendere',
+  5: 'Voglio stupire davvero',
 }
 
 /** Fasce di budget mostrate in pagina. `max: null` = oltre. */

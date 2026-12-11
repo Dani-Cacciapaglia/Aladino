@@ -20,7 +20,7 @@ export async function loadActiveGifts(): Promise<unknown[]> {
   const { data, error } = await c
     .from('gifts')
     .select(
-      'id,name,description,category,price_min,price_max,archetypes,risk,contains,interests,not_for,occasions,delivery,fallback_pitch,keywords,affiliate_url,merchant,image_url,active',
+      'id,name,description,category,price_min,price_max,archetypes,risk,contains,interests,not_for,occasions,delivery,fallback_pitch,keywords,affiliate_url,merchant,image_url,price_checked_at,active',
     )
     .eq('active', true)
     .limit(5000)

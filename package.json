@@ -15,10 +15,14 @@
     "test:watch": "vitest",
     "eval": "tsx scripts/eval.ts",
     "catalog:check": "tsx scripts/check-catalog.ts",
+    "catalog:import": "tsx scripts/import-catalog.ts",
+    "catalog:export": "tsx scripts/export-catalog.ts",
     "seed": "tsx scripts/seed.ts",
     "check": "npm run typecheck && npm run test && npm run catalog:check"
   },
   "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
     "@supabase/supabase-js": "^2.120.0",
     "motion": "^15.0.2",
     "next": "^16.5.1",

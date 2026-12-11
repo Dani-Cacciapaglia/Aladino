@@ -79,6 +79,14 @@ describe('regola del perché', () => {
     expect(passesWhyRule('Un regalo perfetto che renderà felice chiunque.', personalTerms(p, gift('corso-ceramica-tornio-due')))).toBe(false)
   })
 
+  it('l’archetipo conta come dettaglio personale, ma le etichette neutre non creano falsi positivi', () => {
+    const custode = profileFor(answers({ archetype: 'custode' }))
+    const g = gift('coperta-lana-merino')
+    // "Cuore di casa" è l'etichetta mostrata: "a casa" o "domani" non bastano a rendere personale una frase
+    expect(passesWhyRule('Da usare a casa, già da domani sera.', personalTerms(custode, g))).toBe(false)
+    expect(passesWhyRule('Per chi custodisce le serate di famiglia sul divano.', personalTerms(custode, g))).toBe(true)
+  })
+
   it('la spiegazione di riserva aggancia il dettaglio solo se richiama il prodotto', () => {
     const q = profileFor(answers({ free_text: 'Ha visto il video sul kintsugi e vuole imparare la ceramica' }))
     expect(fallbackPitch(gift('corso-ceramica-tornio-due'), q)).toMatch(/^Hai scritto «ceramica»: tre ore/)
