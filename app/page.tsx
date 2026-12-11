@@ -38,7 +38,7 @@ export default function Home() {
         <section className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-6 pb-24 pt-12">
           <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-6">
             <p className="self-start rounded-full bg-corona/15 px-3.5 py-2 text-sm font-semibold text-corona">
-              Sei domande · circa 90 secondi · gratis
+              Sette domande · circa 90 secondi · gratis
             </p>
             <h1 className="text-[clamp(44px,6vw,76px)] font-extrabold leading-[0.98] tracking-[-0.035em]">
               Smetti di regalare cose a caso.

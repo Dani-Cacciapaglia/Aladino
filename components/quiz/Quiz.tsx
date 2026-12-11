@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { saveAnswers } from '@/lib/client/storage'
+import { budgetBand, firstOpenStep, parsePrefill, type BudgetId } from '@/lib/domain/prefill'
 import {
   ARCHETYPE_IDS,
   ARCHETYPES,
@@ -42,14 +43,6 @@ const EXAMPLES = [
 ]
 
 const TOTAL = 7
-type BudgetId = (typeof BUDGET_BANDS)[number]['id']
-
-function isOccasion(v: string | null): v is Occasion {
-  return v !== null && (OCCASION_IDS as readonly string[]).includes(v)
-}
-function isDeadline(v: string | null): v is Deadline {
-  return v !== null && (DEADLINE_IDS as readonly string[]).includes(v)
-}
 
 export function Quiz() {
   const router = useRouter()
@@ -57,34 +50,39 @@ export function Quiz() {
   const reduceMotion = useReducedMotion()
   const headingRef = useRef<HTMLHeadingElement>(null)
 
-  const [step, setStep] = useState(1)
-  const [relation, setRelation] = useState<Relation>()
-  const [occasion, setOccasion] = useState<Occasion | undefined>(() => {
-    const o = params.get('occasione')
-    return isOccasion(o) ? o : undefined
-  })
-  const [deadline, setDeadline] = useState<Deadline>(() => {
-    const d = params.get('entro')
-    return isDeadline(d) ? d : 'settimana'
-  })
-  const [budget, setBudget] = useState<BudgetId>()
-  const [archetype, setArchetype] = useState<Archetype>()
-  const [exclusions, setExclusions] = useState<Exclusion[]>([])
-  const [risk, setRisk] = useState<number>()
+  // Gioco già compilato dalle pagine per occasione o dalla home (vedi lib/domain/prefill.ts).
+  const [prefill] = useState(() => parsePrefill(params))
+  const [step, setStep] = useState(() => firstOpenStep(prefill))
+  const [relation, setRelation] = useState<Relation | undefined>(prefill.relation)
+  const [occasion, setOccasion] = useState<Occasion | undefined>(prefill.occasion)
+  const [deadline, setDeadline] = useState<Deadline>(prefill.deadline ?? 'settimana')
+  const [budget, setBudget] = useState<BudgetId | undefined>(prefill.budget ?? (prefill.relation && DEFAULT_BUDGET_BY_RELATION[prefill.relation]))
+  const [archetype, setArchetype] = useState<Archetype | undefined>(prefill.archetype)
+  const [exclusions, setExclusions] = useState<Exclusion[]>(prefill.exclusions ?? [])
+  const [risk, setRisk] = useState<number | undefined>(prefill.risk)
   const [name, setName] = useState('')
   const [freeText, setFreeText] = useState('')
 
-  // Sposta il focus sul titolo a ogni passo: chi usa lo screen reader sente la nuova domanda.
+  // Sposta il focus sul titolo a ogni passo (non al primo caricamento, dove il
+  // focus resta al campo del nome): chi usa lo screen reader sente la nuova domanda.
+  const firstRender = useRef(true)
   useEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false
+      return
+    }
     headingRef.current?.focus()
   }, [step])
 
   const advance = (delay = 280) => window.setTimeout(() => setStep((s) => Math.min(TOTAL, s + 1)), delay)
   const back = () => setStep((s) => Math.max(1, s - 1))
-  const who = name.trim() || 'questa persona'
+  const trimmed = name.trim()
+  const who = trimmed || 'questa persona'
+  /** "a Giulia" / "a questa persona": forme neutre, senza indovinare il genere. */
+  const toWho = trimmed ? `a ${trimmed}` : 'a questa persona'
 
   function submit() {
-    const band = BUDGET_BANDS.find((b) => b.id === budget) ?? BUDGET_BANDS[1]
+    const band = budget ? budgetBand(budget) : BUDGET_BANDS[1]
     if (!relation || !occasion || !archetype || !risk) return
     saveAnswers({
       relation,
@@ -105,7 +103,23 @@ export function Quiz() {
     1: {
       title: 'Per chi è il regalo?',
       body: (
-        <div role="radiogroup" aria-label="Relazione" className="grid grid-cols-2 gap-2.5">
+        <div className="flex flex-col gap-5">
+          <label className="flex flex-col gap-1.5 text-sm font-semibold text-lilla">
+            <span>
+              Come si chiama? <span className="font-normal text-lilla-2">(facoltativo: lo usiamo solo nelle domande e nelle spiegazioni)</span>
+            </span>
+            <input
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              maxLength={40}
+              autoComplete="off"
+              enterKeyHint="next"
+              className="min-h-11 rounded-2xl border-[1.5px] border-notte-3 bg-notte-2 px-4 text-base font-normal text-crema placeholder:text-lilla-2"
+              placeholder="Giulia"
+            />
+          </label>
+          <p id="relazione" className="-mb-2 text-sm font-semibold text-corona">{trimmed ? `Chi è ${trimmed} per te?` : 'Chi è per te?'}</p>
+        <div role="radiogroup" aria-labelledby="relazione" className="grid grid-cols-2 gap-2.5">
           {RELATION_IDS.map((r) => (
             <Pill
               key={r}
@@ -120,10 +134,11 @@ export function Quiz() {
             </Pill>
           ))}
         </div>
+        </div>
       ),
     },
     2: {
-      title: 'Per quale occasione?',
+      title: trimmed ? `Per quale occasione è il regalo per ${trimmed}?` : 'Per quale occasione?',
       hint: 'E per quando ti serve: così escludiamo ciò che non arriva in tempo.',
       body: (
         <div className="flex flex-col gap-6">
@@ -149,7 +164,7 @@ export function Quiz() {
       ),
     },
     3: {
-      title: 'Quanto vuoi spendere?',
+      title: trimmed ? `Quanto vuoi spendere per ${trimmed}?` : 'Quanto vuoi spendere?',
       hint: relation ? `Per ${RELATIONS[relation].toLowerCase()} di solito si sta qui: cambia pure.` : undefined,
       body: (
         <div role="radiogroup" aria-label="Budget" className="flex flex-col gap-2.5">
@@ -169,7 +184,7 @@ export function Quiz() {
     },
     4: {
       title: `Un sabato libero: dove trovi ${who}?`,
-      hint: 'Scegli la scena che le somiglia di più. Non esiste la risposta sbagliata.',
+      hint: `Scegli la scena che somiglia di più ${toWho}. Non esiste la risposta sbagliata.`,
       body: (
         <div role="radiogroup" aria-label="Tipo di persona" className="flex flex-col gap-2.5">
           {ARCHETYPE_IDS.map((a) => (
@@ -193,7 +208,7 @@ export function Quiz() {
       ),
     },
     5: {
-      title: 'Cosa non le regaleresti mai?',
+      title: `Cosa non regaleresti mai ${toWho}?`,
       hint: 'Tocca tutto quello che vuoi evitare. Il Re prende nota.',
       body: (
         <div className="flex flex-col gap-6">
@@ -214,7 +229,7 @@ export function Quiz() {
       ),
     },
     6: {
-      title: 'Vai sul sicuro o la vuoi stupire?',
+      title: trimmed ? `Con ${trimmed} vai sul sicuro o vuoi stupire?` : 'Vai sul sicuro o vuoi stupire?',
       body: (
         <div role="radiogroup" aria-label="Rischio" className="flex flex-col gap-2.5">
           {([1, 2, 3, 4, 5] as const).map((r) => (
@@ -232,7 +247,7 @@ export function Quiz() {
       ),
     },
     7: {
-      title: 'Un dettaglio che solo tu conosci',
+      title: trimmed ? `Un dettaglio su ${trimmed} che solo tu conosci` : 'Un dettaglio che solo tu conosci',
       hint: 'Facoltativo, ma è la cosa che aiuta di più: una fissazione, un aneddoto, una frase che ripete.',
       body: (
         <form
@@ -242,17 +257,6 @@ export function Quiz() {
             submit()
           }}
         >
-          <label className="flex flex-col gap-1.5 text-sm font-semibold text-lilla">
-            Come si chiama? <span className="font-normal text-lilla-2">(facoltativo, solo per le spiegazioni)</span>
-            <input
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              maxLength={40}
-              autoComplete="off"
-              className="min-h-11 rounded-2xl border-[1.5px] border-notte-3 bg-notte-2 px-4 text-base text-crema placeholder:text-lilla-2"
-              placeholder="Giulia"
-            />
-          </label>
           <label className="flex flex-col gap-1.5 text-sm font-semibold text-lilla">
             Di cosa ha parlato con entusiasmo ultimamente?
             <textarea
