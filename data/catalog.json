@@ -1,0 +1,2008 @@
+[
+  {
+    "id": "corso-ceramica-tornio-due",
+    "name": "Corso di ceramica al tornio per due",
+    "description": "Tre ore in un laboratorio con un ceramista: si impara a centrare l'argilla al tornio e si torna a casa con un pezzo cotto e smaltato.",
+    "category": "esperienza",
+    "price_min": 60,
+    "price_max": 90,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.95,
+      "stratega": 0.15,
+      "custode": 0.4,
+      "sognatore": 0.75
+    },
+    "risk": 3,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "artigianato",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "anniversario",
+      "natale"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Tre ore al tornio con un ceramista trasformano la curiosità in un oggetto fatto con le sue mani, e il secondo posto è per te.",
+    "keywords": [
+      "ceramica",
+      "tornio",
+      "argilla",
+      "laboratorio"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "kit-shibori-indaco",
+    "name": "Kit di tintura shibori all'indaco",
+    "description": "Kit con indaco naturale, guanti, elastici e due foulard di cotone per tingere a mano con la tecnica giapponese shibori.",
+    "category": "fai_da_te",
+    "price_min": 35,
+    "price_max": 50,
+    "archetypes": {
+      "esploratore": 0.35,
+      "creativo": 0.9,
+      "stratega": 0.2,
+      "custode": 0.35,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "artigianato",
+      "giappone",
+      "moda"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Il metodo giapponese vero, non un kit da bambini: alla fine resta un foulard tinto da lei che avrà voglia di indossare.",
+    "keywords": [
+      "shibori",
+      "indaco",
+      "tintura",
+      "tessuto"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "taccuino-cotone-acquerelli",
+    "name": "Taccuino in carta di cotone con acquerelli da viaggio",
+    "description": "Taccuino A5 in carta di cotone 300 g, che regge l'acqua, con una scatoletta di 12 acquerelli in godet e un pennello a serbatoio.",
+    "category": "oggetto",
+    "price_min": 45,
+    "price_max": 70,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.85,
+      "stratega": 0.2,
+      "custode": 0.25,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "arte",
+      "viaggi",
+      "scrittura"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Sta in borsa, regge l'acqua e non ha niente da ricaricare: ogni panchina diventa un posto dove disegnare.",
+    "keywords": [
+      "taccuino",
+      "acquerelli",
+      "schizzi",
+      "carta di cotone"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "degustazione-te-giapponesi",
+    "name": "Degustazione di tè giapponesi da piccola bottega",
+    "description": "Cinque tè verdi giapponesi in piccole latte, dal sencha al gyokuro, con le temperature giuste di infusione scritte a mano.",
+    "category": "da_gustare",
+    "price_min": 30,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.3,
+      "stratega": 0.25,
+      "custode": 0.6,
+      "sognatore": 0.55
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "caffe_te",
+      "giappone",
+      "benessere"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Un rito lento per le domeniche: cinque tè diversi da scoprire uno alla volta, con le istruzioni per farli bene.",
+    "keywords": [
+      "sencha",
+      "matcha",
+      "gyokuro",
+      "tè verde"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "timbro-monogramma-ottone",
+    "name": "Timbro in ottone con monogramma",
+    "description": "Timbro in ottone inciso con le iniziali, con manico in legno e tre bastoncini di ceralacca: per firmare lettere, pacchetti e creazioni.",
+    "category": "personalizzato",
+    "price_min": 40,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.8,
+      "stratega": 0.3,
+      "custode": 0.5,
+      "sognatore": 0.55
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "artigianato",
+      "scrittura",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "lenta",
+    "fallback_pitch": "Un modo elegante per firmare le cose che fa o che spedisce: un dettaglio da artigiano, difficilissimo da riciclare.",
+    "keywords": [
+      "timbro",
+      "monogramma",
+      "ceralacca",
+      "firma"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "cena-al-buio",
+    "name": "Cena al buio per due",
+    "description": "Cena di quattro portate servita completamente al buio da personale non vedente: si indovinano i piatti solo con gusto e olfatto.",
+    "category": "esperienza",
+    "price_min": 80,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.8,
+      "creativo": 0.3,
+      "stratega": 0.3,
+      "custode": 0.3,
+      "sognatore": 0.7
+    },
+    "risk": 5,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cucina",
+      "viaggi"
+    ],
+    "not_for": [
+      "collega",
+      "genitore",
+      "figlio",
+      "nonno",
+      "fratello"
+    ],
+    "occasions": [
+      "anniversario",
+      "san_valentino",
+      "compleanno"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Una sera in cui il cibo si indovina con gli altri sensi: un'esperienza da raccontare per mesi, da vivere insieme.",
+    "keywords": [
+      "cena",
+      "buio",
+      "degustazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "corso-pasta-fresca",
+    "name": "Corso di pasta fresca con una sfoglina",
+    "description": "Lezione di tre ore con una sfoglina: impasto, mattarello, tagliatelle e ravioli, poi si mangia quello che si è fatto.",
+    "category": "esperienza",
+    "price_min": 45,
+    "price_max": 75,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.8,
+      "stratega": 0.2,
+      "custode": 0.75,
+      "sognatore": 0.3
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cucina",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Tre ore con il mattarello in mano e una cena preparata da sé alla fine: un sapere che resta per sempre.",
+    "keywords": [
+      "pasta fresca",
+      "sfoglia",
+      "tagliatelle",
+      "ravioli"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "abbonamento-caffe-torrefazione",
+    "name": "Tre mesi di caffè da piccole torrefazioni",
+    "description": "Ogni mese arriva un caffè specialty diverso, macinato per moka o espresso, con la scheda dell'origine e del torrefattore.",
+    "category": "da_gustare",
+    "price_min": 45,
+    "price_max": 70,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.25,
+      "stratega": 0.35,
+      "custode": 0.5,
+      "sognatore": 0.4
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "caffe_te"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Un caffè nuovo ogni mese da piccoli torrefattori: per tre mesi la colazione diventa un piccolo viaggio.",
+    "keywords": [
+      "caffè",
+      "specialty",
+      "torrefazione",
+      "moka"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "mappa-cielo-stellato",
+    "name": "Mappa del cielo di una data importante",
+    "description": "Stampa su carta fine art del cielo stellato visto da un luogo e in una data scelti, con le costellazioni e una dedica.",
+    "category": "personalizzato",
+    "price_min": 30,
+    "price_max": 55,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.2,
+      "stratega": 0.3,
+      "custode": 0.6,
+      "sognatore": 0.9
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "scienza",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "anniversario",
+      "compleanno",
+      "san_valentino",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Il cielo esatto di una sera che conta, con le stelle al loro posto: un ricordo che si può appendere.",
+    "keywords": [
+      "stelle",
+      "costellazioni",
+      "data",
+      "poster"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "binocolo-astronomia-guida",
+    "name": "Binocolo per l'astronomia con atlante del cielo",
+    "description": "Binocolo 10x50 adatto all'osservazione notturna e un atlante tascabile per trovare crateri lunari, ammassi e la galassia di Andromeda.",
+    "category": "oggetto",
+    "price_min": 90,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.75,
+      "creativo": 0.2,
+      "stratega": 0.6,
+      "custode": 0.2,
+      "sognatore": 0.75
+    },
+    "risk": 3,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "scienza",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Più facile di un telescopio e pronto in un minuto: Luna, ammassi e Andromeda dal balcone, con l'atlante a fare da guida.",
+    "keywords": [
+      "binocolo",
+      "stelle",
+      "luna",
+      "astronomia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "gioco-tavolo-cooperativo",
+    "name": "Gioco da tavolo cooperativo per serate in compagnia",
+    "description": "Un gioco in cui si vince o si perde tutti insieme, per 2–5 giocatori, partite da un'ora e regole che si imparano in dieci minuti.",
+    "category": "oggetto",
+    "price_min": 30,
+    "price_max": 50,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.3,
+      "stratega": 0.9,
+      "custode": 0.55,
+      "sognatore": 0.4
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "giochi"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Si vince o si perde tutti insieme: niente musi lunghi, solo un piano da costruire attorno al tavolo.",
+    "keywords": [
+      "gioco da tavolo",
+      "cooperativo",
+      "serata",
+      "strategia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "escape-room-due",
+    "name": "Escape room per due o per un gruppo",
+    "description": "Un'ora chiusi in una stanza a tema con enigmi da risolvere in squadra prima che scada il tempo. Voucher valido per più persone.",
+    "category": "esperienza",
+    "price_min": 50,
+    "price_max": 120,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.3,
+      "stratega": 0.95,
+      "custode": 0.3,
+      "sognatore": 0.35
+    },
+    "risk": 3,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "giochi"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Sessanta minuti di enigmi, cronometro e lavoro di squadra: il posto giusto per chi ama avere un piano.",
+    "keywords": [
+      "escape room",
+      "enigmi",
+      "squadra"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "puzzle-legno-3d",
+    "name": "Puzzle meccanico in legno da montare",
+    "description": "Kit di pannelli di legno tagliati al laser che, montati senza colla, diventano un meccanismo funzionante con ingranaggi veri.",
+    "category": "fai_da_te",
+    "price_min": 25,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.65,
+      "stratega": 0.85,
+      "custode": 0.3,
+      "sognatore": 0.45
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "giochi",
+      "artigianato"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Ore di concentrazione e alla fine un meccanismo che gira davvero: soddisfazione da ingegnere, senza colla.",
+    "keywords": [
+      "puzzle",
+      "legno",
+      "meccanismo",
+      "modellismo"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "weekend-rifugio",
+    "name": "Notte in rifugio con cena e colazione",
+    "description": "Una notte in un rifugio alpino raggiungibile a piedi, con cena tipica, colazione e il tramonto sopra le nuvole.",
+    "category": "esperienza",
+    "price_min": 90,
+    "price_max": 180,
+    "archetypes": {
+      "esploratore": 0.95,
+      "creativo": 0.2,
+      "stratega": 0.3,
+      "custode": 0.35,
+      "sognatore": 0.6
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "natura",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Si arriva solo a piedi e la sera c'è il tramonto sopra le nuvole: la montagna come la ricorderà.",
+    "keywords": [
+      "rifugio",
+      "montagna",
+      "escursione",
+      "dormire in quota"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "lampada-frontale-mappe",
+    "name": "Kit escursionista: frontale ricaricabile e carta dei sentieri",
+    "description": "Lampada frontale ricaricabile leggera e una carta escursionistica della zona scelta, in custodia impermeabile.",
+    "category": "oggetto",
+    "price_min": 40,
+    "price_max": 70,
+    "archetypes": {
+      "esploratore": 0.9,
+      "creativo": 0.1,
+      "stratega": 0.45,
+      "custode": 0.3,
+      "sognatore": 0.3
+    },
+    "risk": 2,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "natura",
+      "sport"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Per partire prima dell'alba e tornare dopo il tramonto senza pensieri: il kit di chi i sentieri li vive davvero.",
+    "keywords": [
+      "trekking",
+      "frontale",
+      "sentieri",
+      "mappa"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "viaggio-sorpresa",
+    "name": "Viaggio a sorpresa in una città europea",
+    "description": "Volo e hotel per un weekend in una città europea svelata solo due giorni prima della partenza.",
+    "category": "esperienza",
+    "price_min": 150,
+    "price_max": 350,
+    "archetypes": {
+      "esploratore": 1,
+      "creativo": 0.3,
+      "stratega": 0.2,
+      "custode": 0.2,
+      "sognatore": 0.7
+    },
+    "risk": 5,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "viaggi"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "La destinazione si scopre solo due giorni prima: per chi ha sempre lo zaino mezzo pronto.",
+    "keywords": [
+      "viaggio",
+      "sorpresa",
+      "volo",
+      "weekend"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "lezione-arrampicata",
+    "name": "Prima lezione di arrampicata indoor",
+    "description": "Lezione di due ore in palestra di arrampicata con istruttore, scarpette e imbrago inclusi.",
+    "category": "esperienza",
+    "price_min": 30,
+    "price_max": 55,
+    "archetypes": {
+      "esploratore": 0.85,
+      "creativo": 0.2,
+      "stratega": 0.45,
+      "custode": 0.2,
+      "sognatore": 0.3
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "sport",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Due ore in parete con un istruttore: un modo nuovo di mettersi alla prova, senza dover comprare niente.",
+    "keywords": [
+      "arrampicata",
+      "boulder",
+      "palestra"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "massaggio-spa",
+    "name": "Ingresso spa con massaggio",
+    "description": "Mezza giornata in un centro benessere con percorso caldo-freddo e un massaggio di cinquanta minuti.",
+    "category": "esperienza",
+    "price_min": 70,
+    "price_max": 130,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.1,
+      "stratega": 0.1,
+      "custode": 0.75,
+      "sognatore": 0.65
+    },
+    "risk": 1,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "benessere"
+    ],
+    "not_for": [],
+    "occasions": [
+      "festa_mamma",
+      "compleanno",
+      "anniversario",
+      "natale"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Mezza giornata in cui l'unico compito è non fare niente: un regalo che si sente nelle spalle.",
+    "keywords": [
+      "spa",
+      "massaggio",
+      "relax",
+      "terme"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "coperta-lana-merino",
+    "name": "Coperta in lana merino tessuta in Italia",
+    "description": "Plaid in lana merino tessuto da un lanificio italiano, morbido e caldo senza essere pesante.",
+    "category": "oggetto",
+    "price_min": 80,
+    "price_max": 150,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.15,
+      "stratega": 0.1,
+      "custode": 0.95,
+      "sognatore": 0.6
+    },
+    "risk": 1,
+    "contains": [
+      "ingombrante"
+    ],
+    "interests": [
+      "casa",
+      "benessere"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "festa_mamma",
+      "festa_papa"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Il posto preferito del divano diventa ancora più suo: calda, morbida, fatta per durare anni.",
+    "keywords": [
+      "coperta",
+      "lana",
+      "plaid",
+      "divano"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "album-ricordi-stampato",
+    "name": "Album fotografico stampato con i vostri ricordi",
+    "description": "Album rilegato con copertina in tessuto, impaginato con le foto scelte da te e brevi didascalie.",
+    "category": "personalizzato",
+    "price_min": 35,
+    "price_max": 70,
+    "archetypes": {
+      "esploratore": 0.15,
+      "creativo": 0.35,
+      "stratega": 0.1,
+      "custode": 0.95,
+      "sognatore": 0.7
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "famiglia",
+      "fotografia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno",
+      "festa_mamma",
+      "festa_papa",
+      "anniversario"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Le foto che restano nel telefono finalmente su carta, con le vostre didascalie: si sfoglia e si ride.",
+    "keywords": [
+      "album",
+      "foto",
+      "ricordi",
+      "famiglia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "ricettario-famiglia",
+    "name": "Ricettario di famiglia da scrivere insieme",
+    "description": "Quaderno rilegato con pagine guidate per raccogliere le ricette di casa, con spazio per foto e storie dietro ogni piatto.",
+    "category": "personalizzato",
+    "price_min": 25,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.5,
+      "stratega": 0.2,
+      "custode": 0.95,
+      "sognatore": 0.45
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "famiglia",
+      "scrittura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "festa_mamma",
+      "festa_papa"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Le ricette che sanno solo a memoria messe nero su bianco, con le storie che le accompagnano: un patrimonio di famiglia.",
+    "keywords": [
+      "ricette",
+      "famiglia",
+      "quaderno",
+      "nonna"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "kit-orto-balcone",
+    "name": "Kit orto aromatico da balcone",
+    "description": "Vasi in terracotta, terriccio e semi di basilico, timo, menta e prezzemolo, con un calendario di semina.",
+    "category": "fai_da_te",
+    "price_min": 25,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.5,
+      "stratega": 0.3,
+      "custode": 0.75,
+      "sognatore": 0.4
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "giardinaggio",
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Dal balcone alla pentola: basilico e menta coltivati da sé, con un calendario che dice cosa fare e quando.",
+    "keywords": [
+      "orto",
+      "basilico",
+      "aromatiche",
+      "semi",
+      "vasi"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "bonsai-starter",
+    "name": "Bonsai da principiante con attrezzi",
+    "description": "Un bonsai di ficus resistente, adatto a chi comincia, con forbici da potatura e una guida illustrata alle cure.",
+    "category": "oggetto",
+    "price_min": 40,
+    "price_max": 80,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.6,
+      "stratega": 0.5,
+      "custode": 0.6,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "giardinaggio",
+      "giappone"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Una pianta che chiede pazienza e regala calma: il primo bonsai, scelto tra i più facili da tenere vivo.",
+    "keywords": [
+      "bonsai",
+      "ficus",
+      "forbici",
+      "potatura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "vinile-edizione-speciale",
+    "name": "Vinile di un album che ama, in edizione speciale",
+    "description": "Ristampa in vinile colorato o con libretto inedito di un album scelto da te: da ascoltare dall'inizio alla fine.",
+    "category": "oggetto",
+    "price_min": 30,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.3,
+      "stratega": 0.2,
+      "custode": 0.4,
+      "sognatore": 0.9
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "musica"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Un album da ascoltare per intero, come si faceva una volta: copertina grande, libretto, nessuno skip.",
+    "keywords": [
+      "vinile",
+      "disco",
+      "album",
+      "giradischi"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "biglietti-concerto",
+    "name": "Biglietti per un concerto",
+    "description": "Due biglietti per un concerto dal vivo scelto da te, con una serata già pronta in calendario.",
+    "category": "esperienza",
+    "price_min": 50,
+    "price_max": 160,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.2,
+      "stratega": 0.1,
+      "custode": 0.4,
+      "sognatore": 0.85
+    },
+    "risk": 3,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "musica"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Una serata già in calendario con la musica che ama dal vivo: il regalo è anche l'attesa.",
+    "keywords": [
+      "concerto",
+      "live",
+      "biglietti"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "lezione-chitarra",
+    "name": "Pacchetto di lezioni di chitarra",
+    "description": "Quattro lezioni individuali con un insegnante, in studio o online, per cominciare o riprendere lo strumento.",
+    "category": "esperienza",
+    "price_min": 60,
+    "price_max": 120,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.75,
+      "stratega": 0.4,
+      "custode": 0.3,
+      "sognatore": 0.7
+    },
+    "risk": 3,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "musica"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Quattro lezioni per riprendere in mano lo strumento rimasto in un angolo, con qualcuno che ti segue.",
+    "keywords": [
+      "chitarra",
+      "lezioni",
+      "musica"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "libro-illustrato-edizione",
+    "name": "Edizione illustrata di un classico",
+    "description": "Edizione rilegata e illustrata di un romanzo classico, da tenere sullo scaffale e regalare una seconda volta.",
+    "category": "oggetto",
+    "price_min": 25,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.4,
+      "stratega": 0.35,
+      "custode": 0.4,
+      "sognatore": 0.9
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "libri",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Un classico in un'edizione da custodire: per rileggere una storia amata con occhi nuovi.",
+    "keywords": [
+      "libro",
+      "edizione illustrata",
+      "classico"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "abbonamento-libri-sorpresa",
+    "name": "Tre mesi di libri a sorpresa scelti da librai",
+    "description": "Ogni mese un libro scelto da librai indipendenti in base ai gusti indicati, con una lettera che spiega il perché.",
+    "category": "digitale",
+    "price_min": 45,
+    "price_max": 75,
+    "archetypes": {
+      "esploratore": 0.5,
+      "creativo": 0.3,
+      "stratega": 0.4,
+      "custode": 0.3,
+      "sognatore": 0.9
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "libri"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Un libro al mese scelto da un libraio vero, con una lettera che spiega perché: la libreria che viene da lei.",
+    "keywords": [
+      "libri",
+      "abbonamento",
+      "librai",
+      "sorpresa"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "penna-stilografica",
+    "name": "Penna stilografica con inchiostro e taccuino",
+    "description": "Una stilografica affidabile per tutti i giorni, una boccetta d'inchiostro e un taccuino con carta che non trapassa.",
+    "category": "oggetto",
+    "price_min": 40,
+    "price_max": 90,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.5,
+      "stratega": 0.6,
+      "custode": 0.35,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "scrittura"
+    ],
+    "not_for": [],
+    "occasions": [
+      "laurea",
+      "compleanno"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Scrivere a mano torna un piacere: pennino morbido, inchiostro vero e carta che non trapassa.",
+    "keywords": [
+      "stilografica",
+      "inchiostro",
+      "penna",
+      "scrittura"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "corso-fotografia-analogica",
+    "name": "Workshop di fotografia analogica",
+    "description": "Una giornata tra scatto in città e sviluppo in camera oscura, con macchina e pellicola forniti.",
+    "category": "esperienza",
+    "price_min": 70,
+    "price_max": 130,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.8,
+      "stratega": 0.35,
+      "custode": 0.2,
+      "sognatore": 0.7
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "fotografia",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Scatti contati, niente schermo e poi la magia della camera oscura: la fotografia come si faceva una volta.",
+    "keywords": [
+      "fotografia",
+      "pellicola",
+      "camera oscura",
+      "analogica"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "fotocamera-istantanea",
+    "name": "Fotocamera istantanea con pellicole",
+    "description": "Fotocamera a sviluppo istantaneo con tre confezioni di pellicola: la foto esce e si appende subito.",
+    "category": "oggetto",
+    "price_min": 80,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.55,
+      "stratega": 0.1,
+      "custode": 0.55,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "fotografia",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "La foto esce e si può già regalare o appendere: per chi vuole i ricordi in mano, non nel telefono.",
+    "keywords": [
+      "istantanea",
+      "polaroid",
+      "foto",
+      "pellicola"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "cuffie-rumore",
+    "name": "Cuffie con cancellazione del rumore",
+    "description": "Cuffie over-ear senza fili con cancellazione attiva del rumore e lunga autonomia, comode anche per ore.",
+    "category": "oggetto",
+    "price_min": 120,
+    "price_max": 250,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.2,
+      "stratega": 0.5,
+      "custode": 0.3,
+      "sognatore": 0.6
+    },
+    "risk": 1,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "musica",
+      "viaggi",
+      "tecnologia"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Il treno, l'ufficio aperto, l'aereo: tutto sparisce e resta solo quello che vuole ascoltare.",
+    "keywords": [
+      "cuffie",
+      "rumore",
+      "viaggio",
+      "musica"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "smart-garden",
+    "name": "Orto da interno con luce automatica",
+    "description": "Vaso da cucina con luce LED a timer e capsule di semi: basilico e insalata freschi anche d'inverno.",
+    "category": "oggetto",
+    "price_min": 90,
+    "price_max": 160,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.4,
+      "stratega": 0.6,
+      "custode": 0.6,
+      "sognatore": 0.3
+    },
+    "risk": 3,
+    "contains": [
+      "tecnologia"
+    ],
+    "interests": [
+      "giardinaggio",
+      "cucina",
+      "tecnologia"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Basilico fresco a dicembre, senza pollice verde: la luce fa il lavoro, lei raccoglie.",
+    "keywords": [
+      "orto",
+      "luce",
+      "basilico",
+      "cucina"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "degustazione-vini-cantina",
+    "name": "Visita in cantina con degustazione",
+    "description": "Visita guidata a una cantina con passeggiata tra i filari e degustazione di quattro vini con prodotti del territorio.",
+    "category": "esperienza",
+    "price_min": 30,
+    "price_max": 70,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.2,
+      "stratega": 0.35,
+      "custode": 0.4,
+      "sognatore": 0.55
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze",
+      "alcol"
+    ],
+    "interests": [
+      "vino_birra",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Una passeggiata tra i filari e quattro calici raccontati da chi il vino lo fa: una gita fuori porta con un perché.",
+    "keywords": [
+      "cantina",
+      "vino",
+      "degustazione",
+      "vigneto"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "kit-birra-casa",
+    "name": "Kit per fare la birra in casa",
+    "description": "Fermentatore, ingredienti e istruzioni per produrre cinque litri di birra artigianale in cucina.",
+    "category": "fai_da_te",
+    "price_min": 45,
+    "price_max": 80,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.75,
+      "stratega": 0.7,
+      "custode": 0.3,
+      "sognatore": 0.3
+    },
+    "risk": 4,
+    "contains": [
+      "alcol"
+    ],
+    "interests": [
+      "vino_birra",
+      "cucina"
+    ],
+    "not_for": [
+      "figlio"
+    ],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Dalla pentola alla bottiglia in tre settimane: una birra sua, con il nome che deciderà lei.",
+    "keywords": [
+      "birra",
+      "fermentazione",
+      "luppolo"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "cioccolato-bean-to-bar",
+    "name": "Degustazione di cioccolato bean-to-bar",
+    "description": "Sei tavolette di cioccolato fondente da singole origini, con una scheda per assaggiarle dalla più delicata alla più intensa.",
+    "category": "da_gustare",
+    "price_min": 25,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.2,
+      "stratega": 0.25,
+      "custode": 0.55,
+      "sognatore": 0.55
+    },
+    "risk": 1,
+    "contains": [
+      "dolci"
+    ],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "san_valentino",
+      "grazie"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Sei cacao diversi da assaggiare in ordine, con la scheda: si scopre che il fondente non è tutto uguale.",
+    "keywords": [
+      "cioccolato",
+      "fondente",
+      "cacao",
+      "degustazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "olio-extravergine-frantoio",
+    "name": "Olio nuovo da un piccolo frantoio",
+    "description": "Due lattine di olio extravergine della nuova raccolta da un frantoio familiare, con le note di assaggio.",
+    "category": "da_gustare",
+    "price_min": 25,
+    "price_max": 50,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.3,
+      "stratega": 0.2,
+      "custode": 0.85,
+      "sognatore": 0.3
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "cucina"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "grazie"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "L'olio nuovo di un frantoio vero, quello che si sente sul pane caldo: un regalo che si usa ogni giorno.",
+    "keywords": [
+      "olio",
+      "extravergine",
+      "frantoio",
+      "olio nuovo"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "cesto-gastronomia-regionale",
+    "name": "Cesto di specialità di una regione",
+    "description": "Selezione di prodotti di piccoli produttori di una regione italiana scelta da te: pasta, conserve, formaggi stagionati.",
+    "category": "da_gustare",
+    "price_min": 40,
+    "price_max": 90,
+    "archetypes": {
+      "esploratore": 0.5,
+      "creativo": 0.2,
+      "stratega": 0.2,
+      "custode": 0.8,
+      "sognatore": 0.3
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "cucina",
+      "viaggi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "grazie",
+      "secret_santa"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Un viaggio in una regione, da assaggiare a tavola: piccoli produttori, niente da scaffale.",
+    "keywords": [
+      "specialità",
+      "regionali",
+      "gastronomia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "candela-artigianale-profumo",
+    "name": "Candela artigianale in cera di soia",
+    "description": "Candela in cera di soia colata a mano in un vasetto riutilizzabile, con profumo di legni o di agrumi.",
+    "category": "oggetto",
+    "price_min": 18,
+    "price_max": 35,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.3,
+      "stratega": 0.1,
+      "custode": 0.7,
+      "sognatore": 0.7
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "casa",
+      "benessere"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "grazie",
+      "natale"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Un gesto semplice ma non banale: profumo leggero, cera naturale e un vasetto che poi resta.",
+    "keywords": [
+      "candela",
+      "profumo",
+      "cera di soia"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "pianta-grassa-vaso-design",
+    "name": "Pianta grassa in vaso di ceramica fatto a mano",
+    "description": "Una succulenta che chiede acqua due volte al mese, in un vaso di ceramica smaltata a mano.",
+    "category": "oggetto",
+    "price_min": 15,
+    "price_max": 30,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.4,
+      "stratega": 0.2,
+      "custode": 0.55,
+      "sognatore": 0.5
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "giardinaggio",
+      "casa"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "grazie",
+      "laurea"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Una pianta che sopravvive anche a chi viaggia spesso, in un vaso che vale da solo il regalo.",
+    "keywords": [
+      "pianta grassa",
+      "succulenta",
+      "vaso",
+      "ceramica"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "tazza-artigianale-caffe",
+    "name": "Set da caffè in ceramica fatta a mano",
+    "description": "Due tazzine con piattino tornite e smaltate a mano da un laboratorio artigiano, ognuna leggermente diversa.",
+    "category": "oggetto",
+    "price_min": 30,
+    "price_max": 55,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.6,
+      "stratega": 0.2,
+      "custode": 0.6,
+      "sognatore": 0.45
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "caffe_te",
+      "artigianato"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "standard",
+    "fallback_pitch": "Il caffè di ogni mattina in tazzine fatte a mano, ognuna un po' diversa: un piccolo lusso quotidiano.",
+    "keywords": [
+      "tazzine",
+      "ceramica",
+      "caffè",
+      "artigianale"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "mostra-visita-guidata",
+    "name": "Visita guidata a una mostra",
+    "description": "Biglietto per una mostra in corso con visita guidata da uno storico dell'arte.",
+    "category": "esperienza",
+    "price_min": 20,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.5,
+      "creativo": 0.5,
+      "stratega": 0.4,
+      "custode": 0.3,
+      "sognatore": 0.75
+    },
+    "risk": 2,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "arte",
+      "storia_cultura"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Una mostra raccontata da chi la conosce davvero: si esce vedendo cose che da soli sarebbero sfuggite.",
+    "keywords": [
+      "mostra",
+      "museo",
+      "visita guidata"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "adozione-alveare",
+    "name": "Adozione di un alveare con miele a casa",
+    "description": "Adozione a distanza di un alveare: certificato, aggiornamenti dall'apicoltore e vasetti del miele di quel raccolto.",
+    "category": "digitale",
+    "price_min": 30,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.2,
+      "stratega": 0.3,
+      "custode": 0.6,
+      "sognatore": 0.6
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "natura",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un alveare adottato, con le notizie dall'apicoltore e il suo miele a casa: un regalo che continua per mesi.",
+    "keywords": [
+      "api",
+      "miele",
+      "alveare",
+      "adozione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "corso-online-illustrazione",
+    "name": "Corso online di illustrazione",
+    "description": "Corso registrato con un'illustratrice: dalle forme base al personaggio finito, da seguire con i propri tempi.",
+    "category": "digitale",
+    "price_min": 25,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.85,
+      "stratega": 0.4,
+      "custode": 0.2,
+      "sognatore": 0.65
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Un corso da seguire con calma, la sera, con matita e foglio: il disegno smette di essere solo un sogno.",
+    "keywords": [
+      "illustrazione",
+      "disegno",
+      "corso online"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "ritratto-illustrato-animale",
+    "name": "Ritratto illustrato del suo animale",
+    "description": "Illustrazione ad acquerello del suo cane o gatto, dipinta a mano da una foto e spedita pronta da incorniciare.",
+    "category": "personalizzato",
+    "price_min": 40,
+    "price_max": 90,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.4,
+      "stratega": 0.1,
+      "custode": 0.8,
+      "sognatore": 0.7
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "animali",
+      "arte"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "lenta",
+    "fallback_pitch": "Il suo cane o il suo gatto dipinto ad acquerello da una foto: per chi parla dell'animale come di un coinquilino.",
+    "keywords": [
+      "ritratto",
+      "cane",
+      "gatto",
+      "illustrazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "kit-cura-cane",
+    "name": "Kit passeggiata per il cane",
+    "description": "Guinzaglio in corda, sacchetto porta snack e ciotola pieghevole, in materiali resistenti all'acqua.",
+    "category": "oggetto",
+    "price_min": 30,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.1,
+      "stratega": 0.2,
+      "custode": 0.7,
+      "sognatore": 0.2
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "animali",
+      "natura"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Per le passeggiate di tutti i giorni con il cane: pratico, resistente, e il cane approva.",
+    "keywords": [
+      "cane",
+      "guinzaglio",
+      "passeggiata"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "giornale-nascita-data",
+    "name": "Prima pagina di giornale del giorno di nascita",
+    "description": "Copia originale o ristampa della prima pagina di un quotidiano del giorno di nascita, in cartella regalo.",
+    "category": "personalizzato",
+    "price_min": 25,
+    "price_max": 45,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.2,
+      "stratega": 0.4,
+      "custode": 0.7,
+      "sognatore": 0.6
+    },
+    "risk": 2,
+    "contains": [],
+    "interests": [
+      "storia_cultura",
+      "famiglia"
+    ],
+    "not_for": [],
+    "occasions": [
+      "compleanno",
+      "laurea"
+    ],
+    "delivery": "standard",
+    "fallback_pitch": "Che cosa succedeva nel mondo il giorno in cui è nato: una curiosità che fa partire mille racconti.",
+    "keywords": [
+      "giornale",
+      "data di nascita",
+      "prima pagina"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "corso-sushi",
+    "name": "Corso di sushi",
+    "description": "Lezione di tre ore con uno chef: riso, taglio del pesce, maki e nigiri, poi cena con quello che si è preparato.",
+    "category": "esperienza",
+    "price_min": 55,
+    "price_max": 90,
+    "archetypes": {
+      "esploratore": 0.6,
+      "creativo": 0.7,
+      "stratega": 0.3,
+      "custode": 0.4,
+      "sognatore": 0.4
+    },
+    "risk": 3,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cucina",
+      "giappone"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Tre ore con uno chef per capire il riso e il taglio del pesce, poi si cena con i propri maki.",
+    "keywords": [
+      "sushi",
+      "riso",
+      "maki",
+      "nigiri"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "lettere-da-aprire-quando",
+    "name": "Lettere da aprire quando…",
+    "description": "Dodici buste illustrate da riempire con lettere scritte da te, ognuna da aprire in un momento preciso: un giorno storto, un traguardo, una notte insonne.",
+    "category": "personalizzato",
+    "price_min": 15,
+    "price_max": 30,
+    "archetypes": {
+      "esploratore": 0.1,
+      "creativo": 0.5,
+      "stratega": 0.2,
+      "custode": 0.8,
+      "sognatore": 0.85
+    },
+    "risk": 3,
+    "contains": [],
+    "interests": [
+      "scrittura",
+      "famiglia"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "compleanno",
+      "anniversario",
+      "laurea",
+      "san_valentino"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Dodici buste scritte da te, da aprire nei momenti giusti: costano poco, valgono moltissimo.",
+    "keywords": [
+      "lettere",
+      "buste",
+      "momenti"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "abbonamento-cinema",
+    "name": "Carnet di ingressi al cinema d'essai",
+    "description": "Cinque ingressi in un cinema indipendente della sua città, validi tutto l'anno.",
+    "category": "digitale",
+    "price_min": 30,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.3,
+      "creativo": 0.2,
+      "stratega": 0.2,
+      "custode": 0.3,
+      "sognatore": 0.9
+    },
+    "risk": 1,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cinema_serie"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "digitale",
+    "fallback_pitch": "Cinque serate al cinema vero, in sala, per i film che non si guardano sul divano.",
+    "keywords": [
+      "cinema",
+      "film",
+      "carnet",
+      "sala"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "set-gioco-carte-design",
+    "name": "Mazzo di carte da gioco di design con giochi",
+    "description": "Mazzo di carte illustrato da un artista con un libretto di venti giochi per due o più persone.",
+    "category": "oggetto",
+    "price_min": 15,
+    "price_max": 30,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.3,
+      "stratega": 0.7,
+      "custode": 0.5,
+      "sognatore": 0.4
+    },
+    "risk": 1,
+    "contains": [],
+    "interests": [
+      "giochi"
+    ],
+    "not_for": [],
+    "occasions": [
+      "secret_santa",
+      "grazie"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Un mazzo bello da vedere e un libretto di giochi nuovi: piccolo, ma riempie un sacco di serate.",
+    "keywords": [
+      "carte",
+      "mazzo",
+      "giochi"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "sciarpa-cashmere",
+    "name": "Sciarpa in cashmere tinta unita",
+    "description": "Sciarpa in puro cashmere, morbida e leggera, in un colore pieno scelto da te.",
+    "category": "oggetto",
+    "price_min": 70,
+    "price_max": 140,
+    "archetypes": {
+      "esploratore": 0.2,
+      "creativo": 0.1,
+      "stratega": 0.3,
+      "custode": 0.6,
+      "sognatore": 0.5
+    },
+    "risk": 1,
+    "contains": [
+      "vestiti"
+    ],
+    "interests": [
+      "moda"
+    ],
+    "not_for": [],
+    "occasions": [
+      "natale",
+      "compleanno"
+    ],
+    "delivery": "rapida",
+    "fallback_pitch": "Morbida, leggera e calda: un classico che si usa ogni giorno d'inverno, se scegli il suo colore.",
+    "keywords": [
+      "sciarpa",
+      "cashmere",
+      "inverno"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "profumo-niche-campioni",
+    "name": "Discovery set di profumi artigianali",
+    "description": "Sei campioni di profumi di una piccola casa artigianale e un buono per scegliere il formato grande preferito.",
+    "category": "oggetto",
+    "price_min": 30,
+    "price_max": 60,
+    "archetypes": {
+      "esploratore": 0.4,
+      "creativo": 0.3,
+      "stratega": 0.2,
+      "custode": 0.3,
+      "sognatore": 0.75
+    },
+    "risk": 3,
+    "contains": [
+      "profumi_cosmetici"
+    ],
+    "interests": [
+      "benessere",
+      "moda"
+    ],
+    "not_for": [],
+    "occasions": [],
+    "delivery": "rapida",
+    "fallback_pitch": "Sei profumi da provare con calma e un buono per il preferito: niente rischio di sbagliare fragranza.",
+    "keywords": [
+      "profumo",
+      "campioni",
+      "fragranze"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  },
+  {
+    "id": "buono-ristorante-stellato",
+    "name": "Pranzo in un ristorante stellato",
+    "description": "Menu degustazione a pranzo in un ristorante premiato dalle guide, per due persone.",
+    "category": "esperienza",
+    "price_min": 120,
+    "price_max": 300,
+    "archetypes": {
+      "esploratore": 0.7,
+      "creativo": 0.4,
+      "stratega": 0.3,
+      "custode": 0.3,
+      "sognatore": 0.6
+    },
+    "risk": 4,
+    "contains": [
+      "esperienze"
+    ],
+    "interests": [
+      "cucina",
+      "viaggi"
+    ],
+    "not_for": [
+      "collega"
+    ],
+    "occasions": [
+      "anniversario",
+      "compleanno",
+      "laurea"
+    ],
+    "delivery": "digitale",
+    "fallback_pitch": "Un menu degustazione a pranzo, quando costa meno e si gode di più: per chi la cucina la prende sul serio.",
+    "keywords": [
+      "ristorante",
+      "stellato",
+      "menu degustazione"
+    ],
+    "affiliate_url": null,
+    "merchant": null,
+    "image_url": null,
+    "active": true
+  }
+]
