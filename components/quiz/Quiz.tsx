@@ -52,7 +52,8 @@ export function Quiz() {
 
   // Gioco già compilato dalle pagine per occasione o dalla home (vedi lib/domain/prefill.ts).
   const [prefill] = useState(() => parsePrefill(params))
-  const [step, setStep] = useState(() => firstOpenStep(prefill))
+  const [startStep] = useState(() => firstOpenStep(prefill))
+  const [step, setStep] = useState(startStep)
   const [relation, setRelation] = useState<Relation | undefined>(prefill.relation)
   const [occasion, setOccasion] = useState<Occasion | undefined>(prefill.occasion)
   const [deadline, setDeadline] = useState<Deadline>(prefill.deadline ?? 'settimana')
@@ -248,7 +249,10 @@ export function Quiz() {
     },
     7: {
       title: trimmed ? `Un dettaglio su ${trimmed} che solo tu conosci` : 'Un dettaglio che solo tu conosci',
-      hint: 'Facoltativo, ma è la cosa che aiuta di più: una fissazione, un aneddoto, una frase che ripete.',
+      hint:
+        startStep === 7
+          ? 'Le altre risposte sono già compilate (torna indietro per cambiarle). Questo è facoltativo, ma è la cosa che aiuta di più.'
+          : 'Facoltativo, ma è la cosa che aiuta di più: una fissazione, un aneddoto, una frase che ripete.',
       body: (
         <form
           className="flex flex-col gap-4"
@@ -257,6 +261,22 @@ export function Quiz() {
             submit()
           }}
         >
+          {startStep > 1 && (
+            // Arrivati con il gioco già compilato: il passo del nome è stato saltato.
+            <label className="flex flex-col gap-1.5 text-sm font-semibold text-lilla">
+              <span>
+                Come si chiama? <span className="font-normal text-lilla-2">(facoltativo)</span>
+              </span>
+              <input
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                maxLength={40}
+                autoComplete="off"
+                className="min-h-11 rounded-2xl border-[1.5px] border-notte-3 bg-notte-2 px-4 text-base font-normal text-crema placeholder:text-lilla-2"
+                placeholder="Es. Giulia"
+              />
+            </label>
+          )}
           <label className="flex flex-col gap-1.5 text-sm font-semibold text-lilla">
             Di cosa ha parlato con entusiasmo ultimamente?
             <textarea

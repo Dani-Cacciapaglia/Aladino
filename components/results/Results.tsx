@@ -6,18 +6,11 @@ import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
 import { Crown } from '@/components/brand/Crown'
 import { ShareList } from './ShareList'
+import { priceLabel, TAG_COLORS } from './tags'
 import { loadAnswers, saveResults, track } from '@/lib/client/storage'
 import { FEEDBACK_REASON_IDS, FEEDBACK_REASONS, type AnswersInput, type FeedbackReason, type MatchResponse, type Pick } from '@/lib/domain/schemas'
-import { ARCHETYPES, CATEGORIES, EXCLUSIONS, INTERESTS, RELATIONS, type Category } from '@/lib/domain/vocabulary'
+import { ARCHETYPES, CATEGORIES, EXCLUSIONS, INTERESTS, RELATIONS } from '@/lib/domain/vocabulary'
 
-const TAG_COLORS: Record<Category, string> = {
-  esperienza: 'bg-[#f1e8ff] text-[#4b2a7b]',
-  oggetto: 'bg-[#e3f1ec] text-[#1f5a47]',
-  fai_da_te: 'bg-[#ffe7df] text-[#8a3a2c]',
-  da_gustare: 'bg-[#fff1c9] text-[#6b4e00]',
-  personalizzato: 'bg-[#e6eeff] text-[#23408a]',
-  digitale: 'bg-[#eceff3] text-[#334155]',
-}
 
 type State =
   | { kind: 'loading' }
@@ -36,9 +29,6 @@ async function fetchMatch(answers: AnswersInput, excludeIds: string[]): Promise<
   return body
 }
 
-function price(gift: Pick['gift']): string {
-  return gift.price_min === gift.price_max ? `€${gift.price_min}` : `€${gift.price_min}–${gift.price_max}`
-}
 
 export function Results() {
   const reduceMotion = useReducedMotion()
@@ -188,7 +178,7 @@ export function Results() {
                       {CATEGORIES[pick.gift.category]}
                       {pick.is_wildcard ? ' · jolly' : ''}
                     </span>
-                    <span className="text-sm font-semibold text-inchiostro">{price(pick.gift)}</span>
+                    <span className="text-sm font-semibold text-inchiostro">{priceLabel(pick.gift)}</span>
                   </div>
                   {pick.gift.image_url && (
                     <Image

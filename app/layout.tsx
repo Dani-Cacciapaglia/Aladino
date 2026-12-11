@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
+import { siteUrl } from '@/lib/site/url'
 import { display, sans } from './fonts'
 import './globals.css'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
   title: 'Il Re dei Regali — il regalo giusto, con il suo perché',
   description:
     'Sette domande, circa 90 secondi: cinque idee regalo scelte per quella persona, ognuna con il motivo per cui le piacerà. Gratis.',
